@@ -18329,6 +18329,137 @@
         "key": "pzg0OkKku2M",
         "checked": "2026-11-27"
       }
+    },
+    "https://www.metacritic.com/movie/a-fox-under-a-pink-moon/": {
+      "title": "A Fox Under a Pink Moon",
+      "score": 78,
+      "media": "movie",
+      "release_date": "Dec 2, 2026",
+      "emitted_at": "2026-12-02T05:17:02.014507+00:00",
+      "feed_date": "2026-12-02T05:17:02.014507+00:00",
+      "image": "https://www.metacritic.com/a/img/resize/9919382d0d2bd4334ab40bdbd7feecbe9e202693/catalog/provider/7/2/7-1795143057.jpg?auto=webp&fit=cover&height=288&quality=70&width=192",
+      "detail": {
+        "critic_count": 5,
+        "pos": 100,
+        "user_tbd": true,
+        "image": "https://www.metacritic.com/a/img/resize/885e96630a78260565a49e1c22e7cdbc0ad5bff6/catalog/provider/7/2/7-1795143037.jpg?auto=webp&fit=crop&height=675&width=1200",
+        "v": 3
+      },
+      "providers": {
+        "v": 3,
+        "match": false,
+        "checked": "2026-12-02"
+      },
+      "trailer": {
+        "v": 3,
+        "key": null,
+        "no_id": true
+      }
+    },
+    "https://www.metacritic.com/tv/trinity/": {
+      "title": "Trinity",
+      "score": 38,
+      "media": "tv",
+      "release_date": "Dec 1, 2026",
+      "emitted_at": "2026-12-02T05:17:02.014507+00:00",
+      "feed_date": "2026-12-02T05:17:02.014507+00:00",
+      "image": "https://www.metacritic.com/a/img/resize/2b58e80d101644159ac6ad82bb444d794bb0ca11/catalog/provider/2/2/2-56ba51e6d1103e187767680d818b0b56.jpg?auto=webp&fit=cover&height=288&quality=70&width=192",
+      "detail": {
+        "critic_count": 8,
+        "user_count": 13,
+        "user_score": 4.8,
+        "image": "https://www.metacritic.com/a/img/resize/c479910c649d1a35bbe4d0b9625d5c5abd4a775f/catalog/provider/2/13/2-64f3bbf34498454a989c75ba9fc7fb92.jpg?auto=webp&fit=crop&height=675&width=1200",
+        "v": 3
+      },
+      "providers": {
+        "v": 3,
+        "match": true,
+        "summary": {
+          "flat": [
+            "Netflix"
+          ]
+        },
+        "tmdb": "294607",
+        "checked": "2026-12-02"
+      },
+      "trailer": {
+        "v": 3,
+        "key": "oMeVvhr7GZw",
+        "checked": "2026-12-02"
+      }
+    },
+    "https://www.metacritic.com/tv/the-good-daughter/": {
+      "title": "The Good Daughter",
+      "score": 64,
+      "media": "tv",
+      "release_date": "Nov 12, 2026",
+      "emitted_at": "2026-12-02T05:17:02.014507+00:00",
+      "feed_date": "2026-12-02T05:17:02.014507+00:00",
+      "image": "https://www.metacritic.com/a/img/resize/3343af12758eeb216035ddead9879010e05286db/catalog/provider/2/2/2-f5596042f029a3a37b7c1ac7ebfdab2f.jpg?auto=webp&fit=cover&height=288&quality=70&width=192",
+      "detail": {
+        "critic_count": 16,
+        "pos": 63,
+        "user_count": 19,
+        "user_score": 5.1,
+        "image": "https://www.metacritic.com/a/img/resize/b8cb19b91bb095ab81e7cd2148cea25f62c53a59/catalog/provider/2/13/2-7200d96792d1e0bb3e7d23b206534de0.jpg?auto=webp&fit=crop&height=675&width=1200",
+        "v": 3
+      },
+      "providers": {
+        "v": 3,
+        "match": true,
+        "summary": {
+          "flat": [
+            "HBO Max"
+          ]
+        },
+        "tmdb": "249565",
+        "checked": "2026-12-02"
+      },
+      "trailer": {
+        "v": 3,
+        "key": "Kjwbn5AF_3E",
+        "checked": "2026-12-02"
+      }
+    },
+    "https://www.metacritic.com/tv/happy-face/": {
+      "title": "Happy Face",
+      "score": 55,
+      "media": "tv",
+      "release_date": "Dec 31, 2025",
+      "emitted_at": "2026-12-02T05:17:02.014507+00:00",
+      "feed_date": "2026-12-02T05:17:02.014507+00:00",
+      "image": "https://www.metacritic.com/a/img/resize/acd60b55e57aacc2b672a0fd5a35e8024aab3567/catalog/provider/2/2/2-ce076358f485f1caadf5a2f8bb5738bf.jpg?auto=webp&fit=cover&height=288&quality=70&width=192",
+      "detail": {
+        "critic_count": 15,
+        "pos": 33,
+        "user_count": 18,
+        "user_score": 6.0,
+        "image": "https://www.metacritic.com/a/img/resize/5af025dee21456daafcea007f3ac50aeb533f23d/catalog/provider/2/2/2-6a7aee8766adde082baeb42406ed0665.jpg?auto=webp&fit=crop&height=675&width=1200",
+        "v": 3
+      },
+      "providers": {
+        "v": 3,
+        "match": true,
+        "summary": {
+          "flat": [
+            "Paramount+"
+          ],
+          "buy_from": 14.99,
+          "buy_at": "Amazon Video",
+          "buy": {
+            "shop": "Apple TV Store",
+            "price": 14.99,
+            "url": null
+          }
+        },
+        "tmdb": "243217",
+        "checked": "2026-12-02"
+      },
+      "trailer": {
+        "v": 3,
+        "key": "1e2bUS9ROrw",
+        "checked": "2026-12-02"
+      }
     }
   },
   "seasons": {
@@ -20221,6 +20352,77 @@
     },
     "https://www.metacritic.com/tv/beyond-paradise/season-5/": {
       "first_seen": "2026-11-30"
+    },
+    "https://www.metacritic.com/tv/american-pickers/season-27/": {
+      "first_seen": "2026-12-02"
+    },
+    "https://www.metacritic.com/tv/beyond-the-gates/season-2/": {
+      "first_seen": "2026-12-02"
+    },
+    "https://www.metacritic.com/tv/billionaire-island/season-2/": {
+      "first_seen": "2026-12-02"
+    },
+    "https://www.metacritic.com/tv/death-and-other-details/season-2/": {
+      "first_seen": "2026-12-02"
+    },
+    "https://www.metacritic.com/tv/diners-drive-ins-dives/season-53/": {
+      "first_seen": "2026-12-02"
+    },
+    "https://www.metacritic.com/tv/dora/season-4/": {
+      "first_seen": "2026-12-02"
+    },
+    "https://www.metacritic.com/tv/duck-dynasty-the-revival/season-2/": {
+      "first_seen": "2026-12-02"
+    },
+    "https://www.metacritic.com/tv/ghost-adventures/season-30/": {
+      "first_seen": "2026-12-02"
+    },
+    "https://www.metacritic.com/tv/gypsy-rose-life-after-lock-up/season-2/": {
+      "first_seen": "2026-12-02"
+    },
+    "https://www.metacritic.com/tv/is-it-cake/season-4/": {
+      "first_seen": "2026-12-02"
+    },
+    "https://www.metacritic.com/tv/love-island-uk/season-12/": {
+      "first_seen": "2026-12-02"
+    },
+    "https://www.metacritic.com/tv/my-life-with-the-walter-boys/season-3/": {
+      "first_seen": "2026-12-02"
+    },
+    "https://www.metacritic.com/tv/project-runway/season-21/": {
+      "first_seen": "2026-12-02"
+    },
+    "https://www.metacritic.com/tv/red-dwarf/season-14/": {
+      "first_seen": "2026-12-02"
+    },
+    "https://www.metacritic.com/tv/sesame-street/season-55/": {
+      "first_seen": "2026-12-02"
+    },
+    "https://www.metacritic.com/tv/sullivans-crossing/season-4/": {
+      "first_seen": "2026-12-02"
+    },
+    "https://www.metacritic.com/tv/the-grand-tour/season-7/": {
+      "first_seen": "2026-12-02"
+    },
+    "https://www.metacritic.com/tv/the-perfect-couple/season-2/": {
+      "first_seen": "2026-12-02"
+    },
+    "https://www.metacritic.com/tv/the-rookie/season-8/": {
+      "first_seen": "2026-12-02"
+    },
+    "https://www.metacritic.com/tv/the-steve-wilkos-show/season-19/": {
+      "first_seen": "2026-12-02",
+      "ok": true
+    },
+    "https://www.metacritic.com/tv/the-studio/season-2/": {
+      "first_seen": "2026-12-02",
+      "ok": true
+    },
+    "https://www.metacritic.com/tv/the-watcher-2022/season-2/": {
+      "first_seen": "2026-12-02"
+    },
+    "https://www.metacritic.com/tv/tyler-perrys-sistas/season-9/": {
+      "first_seen": "2026-12-02"
     }
   }
 }
