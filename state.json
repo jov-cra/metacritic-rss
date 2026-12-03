@@ -18460,14 +18460,101 @@
         "key": "1e2bUS9ROrw",
         "checked": "2026-12-02"
       }
+    },
+    "https://www.metacritic.com/movie/iron-boy/": {
+      "title": "Iron Boy",
+      "score": 84,
+      "media": "movie",
+      "release_date": "Dec 3, 2026",
+      "emitted_at": "2026-12-03T05:43:13.886234+00:00",
+      "feed_date": "2026-12-03T05:43:13.886234+00:00",
+      "image": "https://www.metacritic.com/a/img/resize/c416c45a3788e44311f7bd0a0eb1248eba59487b/catalog/provider/2/13/2-7edd12ddb8a7d9c29826aecaa98f88d5.jpg?auto=webp&fit=cover&height=288&quality=70&width=192",
+      "detail": {
+        "critic_count": 9,
+        "pos": 100,
+        "user_tbd": true,
+        "image": "https://www.metacritic.com/a/img/resize/46c7af52eadd72c492a6615fd59e638958ffaf8d/catalog/provider/5/2/5-tt36639956.jpg?auto=webp&fit=crop&height=675&width=1200",
+        "v": 3
+      },
+      "providers": {
+        "v": 3,
+        "match": true,
+        "summary": {},
+        "tmdb": "947493",
+        "checked": "2026-12-03"
+      },
+      "trailer": {
+        "v": 3,
+        "key": "o8C3_DgvKPw",
+        "checked": "2026-12-03"
+      }
+    },
+    "https://www.metacritic.com/movie/the-man-with-the-bag/": {
+      "title": "The Man with the Bag",
+      "score": 36,
+      "media": "movie",
+      "release_date": "Dec 2, 2026",
+      "emitted_at": "2026-12-03T05:43:13.886234+00:00",
+      "feed_date": "2026-12-03T05:43:13.886234+00:00",
+      "image": "https://www.metacritic.com/a/img/resize/c648af8f032f762187c9fb14586ede10eddc1ba3/catalog/provider/2/2/2-a16d3249b9570ce4d9e5140e875e85d1.jpg?auto=webp&fit=cover&height=288&quality=70&width=192",
+      "detail": {
+        "critic_count": 7,
+        "pos": 0,
+        "user_tbd": true,
+        "image": "https://www.metacritic.com/a/img/resize/e9269f798aa15e086a6036d3243e9c6cebe6fee2/catalog/provider/2/13/2-ad11da5abb8400330bf23daae6322ca8.jpg?auto=webp&fit=crop&height=675&width=1200",
+        "v": 3
+      },
+      "providers": {
+        "v": 3,
+        "match": true,
+        "summary": {
+          "flat": [
+            "Prime Video"
+          ]
+        },
+        "tmdb": "1137888",
+        "checked": "2026-12-03"
+      },
+      "trailer": {
+        "v": 3,
+        "key": "PEVkJHLq4rQ",
+        "checked": "2026-12-03"
+      }
+    },
+    "https://www.metacritic.com/tv/bad-monkey/season-2/": {
+      "title": "Bad Monkey: Season 2",
+      "score": 85,
+      "media": "tv",
+      "release_date": "Dec 2, 2026",
+      "emitted_at": "2026-12-03T05:43:13.886234+00:00",
+      "feed_date": "2026-12-03T05:43:13.886234+00:00",
+      "image": "https://www.metacritic.com/a/img/resize/41886c2e165420d5a8026a5d543982fc589ad976/catalog/provider/2/2/2-441d1be7e7af0a69ec725f11e4480af5.jpg?auto=webp&fit=cover&height=288&quality=70&width=192",
+      "detail": {
+        "critic_count": 8,
+        "pos": 100,
+        "user_tbd": true,
+        "image": "https://www.metacritic.com/a/img/resize/805367e93f3749bcd23cc3067fc526ec56aa4c7f/catalog/provider/2/13/2-71c1468a6a014f232401a39a0893d408.jpg?auto=webp&fit=crop&height=675&width=1200",
+        "v": 3
+      },
+      "providers": {
+        "v": 3,
+        "match": true,
+        "summary": {
+          "flat": [
+            "Apple TV"
+          ]
+        },
+        "tmdb": "130853",
+        "checked": "2026-12-03"
+      },
+      "trailer": {
+        "v": 3,
+        "key": "9ZiePpwIlAE",
+        "checked": "2026-12-03"
+      }
     }
   },
   "seasons": {
-    "https://www.metacritic.com/tv/bad-monkey/season-2/": {
-      "first_seen": "2026-10-17",
-      "ok": true,
-      "premiere": "Dec 2, 2026"
-    },
     "https://www.metacritic.com/tv/city-of-god-the-fight-rages-on/season-2/": {
       "first_seen": "2026-10-17",
       "ok": true,
@@ -20316,7 +20403,8 @@
       "first_seen": "2026-11-20"
     },
     "https://www.metacritic.com/tv/cb-strike/season-7/": {
-      "first_seen": "2026-11-21"
+      "first_seen": "2026-11-21",
+      "ok": true
     },
     "https://www.metacritic.com/tv/lil-kev/season-2/": {
       "first_seen": "2026-11-24"
@@ -20423,6 +20511,9 @@
     },
     "https://www.metacritic.com/tv/tyler-perrys-sistas/season-9/": {
       "first_seen": "2026-12-02"
+    },
+    "https://www.metacritic.com/tv/dance-moms-a-new-era/season-3/": {
+      "first_seen": "2026-12-03"
     }
   }
 }
