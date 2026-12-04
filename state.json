@@ -18552,6 +18552,400 @@
         "key": "9ZiePpwIlAE",
         "checked": "2026-12-03"
       }
+    },
+    "https://www.metacritic.com/movie/everybody-digs-bill-evans/": {
+      "title": "Everybody Digs Bill Evans",
+      "score": 81,
+      "media": "movie",
+      "release_date": "Dec 4, 2026",
+      "emitted_at": "2026-12-04T06:26:18.089106+00:00",
+      "feed_date": "2026-12-04T06:26:18.089106+00:00",
+      "image": "https://www.metacritic.com/a/img/resize/5f94094c4707903a550bed615c05d3ccb41db847/catalog/provider/5/2/5-tt34347792.jpg?auto=webp&fit=cover&height=288&quality=70&width=192",
+      "detail": {
+        "critic_count": 11,
+        "pos": 100,
+        "user_tbd": true,
+        "image": "https://www.metacritic.com/a/img/resize/2ac310eec71b9ebcccfa0f8b50b2773ae8367def/catalog/provider/7/2/7-1778900265.jpg?auto=webp&fit=crop&height=675&width=1200",
+        "v": 3
+      },
+      "providers": {
+        "v": 3,
+        "match": false,
+        "checked": "2026-12-04"
+      },
+      "trailer": {
+        "v": 3,
+        "key": null,
+        "no_id": true
+      }
+    },
+    "https://www.metacritic.com/movie/the-fox-2026/": {
+      "title": "The Fox",
+      "score": 67,
+      "media": "movie",
+      "release_date": "Dec 4, 2026",
+      "emitted_at": "2026-12-04T06:26:18.089106+00:00",
+      "feed_date": "2026-12-04T06:26:18.089106+00:00",
+      "image": "https://www.metacritic.com/a/img/resize/26a782f1396c0849dc5ec825229d4aca39cce210/catalog/provider/7/2/7-1794456911.jpg?auto=webp&fit=cover&height=288&quality=70&width=192",
+      "detail": {
+        "critic_count": 7,
+        "pos": 71,
+        "user_tbd": true,
+        "image": "https://www.metacritic.com/a/img/resize/77d135b8445ffa3b0dc1a7ad158faa927a66bbb3/catalog/provider/7/2/7-1773678286.jpg?auto=webp&fit=crop&height=675&width=1200",
+        "v": 3
+      },
+      "providers": {
+        "v": 3,
+        "match": false,
+        "checked": "2026-12-04"
+      },
+      "trailer": {
+        "v": 3,
+        "key": null,
+        "no_id": true
+      }
+    },
+    "https://www.metacritic.com/movie/the-friends-house-is-here/": {
+      "title": "The Friend's House Is Here",
+      "score": 82,
+      "media": "movie",
+      "release_date": "Dec 4, 2026",
+      "emitted_at": "2026-12-04T06:26:18.089106+00:00",
+      "feed_date": "2026-12-04T06:26:18.089106+00:00",
+      "image": "https://www.metacritic.com/a/img/resize/cdafeac35558e86738f0beb0a10e5e5582c03c3f/catalog/provider/7/2/7-1769790690.jpg?auto=webp&fit=cover&height=288&quality=70&width=192",
+      "detail": {
+        "critic_count": 12,
+        "pos": 100,
+        "user_tbd": true,
+        "image": "https://www.metacritic.com/a/img/resize/731775df2c234d1e7de10c9924ff1965184a33d5/catalog/provider/7/2/7-1769790679.jpg?auto=webp&fit=crop&height=675&width=1200",
+        "v": 3
+      },
+      "providers": {
+        "v": 3,
+        "match": false,
+        "checked": "2026-12-04"
+      },
+      "trailer": {
+        "v": 3,
+        "key": null,
+        "no_id": true
+      }
+    },
+    "https://www.metacritic.com/movie/the-gallerist/": {
+      "title": "The Gallerist",
+      "score": 45,
+      "media": "movie",
+      "release_date": "Dec 4, 2026",
+      "emitted_at": "2026-12-04T06:26:18.089106+00:00",
+      "feed_date": "2026-12-04T06:26:18.089106+00:00",
+      "image": "https://www.metacritic.com/a/img/resize/6a009472003d485e1518a6a4a24e95a42f89b090/catalog/provider/7/2/7-1794509379.jpg?auto=webp&fit=cover&height=288&quality=70&width=192",
+      "detail": {
+        "critic_count": 15,
+        "pos": 13,
+        "user_tbd": true,
+        "image": "https://www.metacritic.com/a/img/resize/63e4189fe0e8bd8107f3beb5da1b17eebe773cdf/catalog/provider/7/2/7-1767652521.jpg?auto=webp&fit=crop&height=675&width=1200",
+        "v": 3
+      },
+      "providers": {
+        "v": 3,
+        "match": true,
+        "summary": {
+          "flat": [
+            "Netflix"
+          ]
+        },
+        "tmdb": "1379537",
+        "checked": "2026-12-04"
+      },
+      "trailer": {
+        "v": 3,
+        "key": "2ZW9QDB_PHA",
+        "checked": "2026-12-04"
+      }
+    },
+    "https://www.metacritic.com/movie/a-long-winter/": {
+      "title": "A Long Winter",
+      "score": 75,
+      "media": "movie",
+      "release_date": "Dec 4, 2026",
+      "emitted_at": "2026-12-04T06:26:18.089106+00:00",
+      "feed_date": "2026-12-04T06:26:18.089106+00:00",
+      "image": "https://www.metacritic.com/a/img/resize/aadc2113648ab6be321e6be7ce6b3d8a99aff5b1/catalog/provider/7/2/7-1792016096.jpg?auto=webp&fit=cover&height=288&quality=70&width=192",
+      "detail": {
+        "critic_count": 15,
+        "pos": 87,
+        "user_tbd": true,
+        "image": "https://www.metacritic.com/a/img/resize/aea4c2f6f1ea099c3814b6d4e7ab22ff7c38c933/catalog/provider/7/2/7-1788582270.jpg?auto=webp&fit=crop&height=675&width=1200",
+        "v": 3
+      },
+      "providers": {
+        "v": 3,
+        "match": true,
+        "summary": {},
+        "tmdb": "1534221",
+        "checked": "2026-12-04"
+      },
+      "trailer": {
+        "v": 3,
+        "key": "MpIwPydkWac",
+        "checked": "2026-12-04"
+      }
+    },
+    "https://www.metacritic.com/movie/above-the-below/": {
+      "title": "Above the Below",
+      "score": 32,
+      "media": "movie",
+      "release_date": "Dec 4, 2026",
+      "emitted_at": "2026-12-04T06:26:18.089106+00:00",
+      "feed_date": "2026-12-04T06:26:18.089106+00:00",
+      "image": "https://www.metacritic.com/a/img/resize/0429e4c26f960434153482c5563230882fd01ab0/catalog/provider/2/13/2-2dbe111e56a459d2922b37f959a4c085.jpg?auto=webp&fit=cover&height=288&quality=70&width=192",
+      "detail": {
+        "critic_count": 4,
+        "pos": 0,
+        "user_tbd": true,
+        "image": "https://www.metacritic.com/a/img/resize/98cc3a0ecea88983e0893a01f1f3619bea97b6ea/catalog/provider/2/13/2-b60d8014a8c4a3febbb7e81feeab6457.jpg?auto=webp&fit=crop&height=675&width=1200",
+        "v": 3
+      },
+      "providers": {
+        "v": 3,
+        "match": true,
+        "summary": {
+          "cinema": true
+        },
+        "tmdb": "1198746",
+        "titles": [
+          "Above the Below"
+        ],
+        "year": 2026,
+        "checked": "2026-12-04"
+      },
+      "trailer": {
+        "v": 3,
+        "key": "uO4wsV7HEUY",
+        "checked": "2026-12-04"
+      },
+      "kino": {
+        "v": 1,
+        "checked": "2026-12-04",
+        "shows": []
+      }
+    },
+    "https://www.metacritic.com/movie/ray-gunn/": {
+      "title": "Ray Gunn",
+      "score": 74,
+      "media": "movie",
+      "release_date": "Dec 4, 2026",
+      "emitted_at": "2026-12-04T06:26:18.089106+00:00",
+      "feed_date": "2026-12-04T06:26:18.089106+00:00",
+      "image": "https://www.metacritic.com/a/img/resize/d93621768309d087f253ed7e1627cc39eb7848d3/catalog/provider/7/2/7-1790186576.jpg?auto=webp&fit=cover&height=288&quality=70&width=192",
+      "detail": {
+        "critic_count": 30,
+        "pos": 77,
+        "user_tbd": true,
+        "image": "https://www.metacritic.com/a/img/resize/819f4b2bf875e44b29d540e0e8176c67e2b4e7b8/catalog/provider/7/2/7-1795583022.jpg?auto=webp&fit=crop&height=675&width=1200",
+        "v": 3
+      },
+      "providers": {
+        "v": 3,
+        "match": true,
+        "summary": {},
+        "tmdb": "940009",
+        "checked": "2026-12-04"
+      },
+      "trailer": {
+        "v": 3,
+        "key": "oAmCTknTA6I",
+        "checked": "2026-12-04"
+      }
+    },
+    "https://www.metacritic.com/movie/behemoth-2026/": {
+      "title": "Behemoth!",
+      "score": 72,
+      "media": "movie",
+      "release_date": "Dec 4, 2026",
+      "emitted_at": "2026-12-04T06:26:18.089106+00:00",
+      "feed_date": "2026-12-04T06:26:18.089106+00:00",
+      "image": "https://www.metacritic.com/a/img/resize/9cf19e3ac5892d7f7223312c8ca721c5bb979afb/catalog/provider/2/2/2-a20b21c39c808c0c166157cce897e977.jpg?auto=webp&fit=cover&height=288&quality=70&width=192",
+      "detail": {
+        "critic_count": 40,
+        "pos": 78,
+        "user_tbd": true,
+        "image": "https://www.metacritic.com/a/img/resize/06615e94dc088a90df046de42e8baa03f118d836/catalog/provider/2/2/2-d3b4bde1fdf56b561e6bcb8c4b502e1f.jpg?auto=webp&fit=crop&height=675&width=1200",
+        "v": 3
+      },
+      "providers": {
+        "v": 3,
+        "match": true,
+        "summary": {
+          "cinema": true
+        },
+        "tmdb": "1452168",
+        "titles": [
+          "Behemoth!"
+        ],
+        "year": 2026,
+        "checked": "2026-12-04"
+      },
+      "trailer": {
+        "v": 3,
+        "key": "I6tMFYT9s7E",
+        "checked": "2026-12-04"
+      },
+      "kino": {
+        "v": 1,
+        "checked": "2026-12-04",
+        "shows": [
+          {
+            "datum": "2026-12-04",
+            "zeit": "15:00",
+            "kino": "City-Atelier Kinos",
+            "fassung": "OmU",
+            "url": "https://www.indiekino.de/kinoprogramm/en/muenchen/kinos/muenchen_city-atelier_kinos",
+            "art": "programm"
+          },
+          {
+            "datum": "2026-12-04",
+            "zeit": "20:30",
+            "kino": "City-Atelier Kinos",
+            "fassung": "OmU",
+            "url": "https://www.indiekino.de/kinoprogramm/en/muenchen/kinos/muenchen_city-atelier_kinos",
+            "art": "programm"
+          },
+          {
+            "datum": "2026-12-04",
+            "zeit": "20:30",
+            "kino": "Museum-Lichtspiele",
+            "fassung": "OV",
+            "url": "https://www.kinoheld.de/kino/muenchen/museum-lichtspiele-muenchen/vorstellung/3735294248",
+            "art": "vorstellung"
+          }
+        ]
+      }
+    },
+    "https://www.metacritic.com/movie/violent-night-2/": {
+      "title": "Violent Night 2",
+      "score": 48,
+      "media": "movie",
+      "release_date": "Dec 4, 2026",
+      "emitted_at": "2026-12-04T06:26:18.089106+00:00",
+      "feed_date": "2026-12-04T06:26:18.089106+00:00",
+      "image": "https://www.metacritic.com/a/img/resize/73701f8054a69ea71833ee73ee2d432b98bb7093/catalog/provider/2/13/2-bd58ea241adf20d221f76d8c25d95b51.jpg?auto=webp&fit=cover&height=288&quality=70&width=192",
+      "detail": {
+        "critic_count": 16,
+        "pos": 25,
+        "user_tbd": true,
+        "image": "https://www.metacritic.com/a/img/resize/87b1179d62e7da21862796c41e7d7aa2b4e458dc/catalog/provider/7/2/7-1785951800.jpg?auto=webp&fit=crop&height=675&width=1200",
+        "v": 3
+      },
+      "providers": {
+        "v": 3,
+        "match": true,
+        "summary": {
+          "cinema": true
+        },
+        "tmdb": "1078446",
+        "titles": [
+          "Violent Night 2"
+        ],
+        "year": 2026,
+        "checked": "2026-12-04"
+      },
+      "trailer": {
+        "v": 3,
+        "key": "FmM2giDwLAE",
+        "checked": "2026-12-04"
+      },
+      "kino": {
+        "v": 1,
+        "checked": "2026-12-04",
+        "shows": [
+          {
+            "datum": "2026-12-04",
+            "zeit": "19:45",
+            "kino": "Mathäser der Filmpalast",
+            "fassung": "OV",
+            "url": "https://www.indiekino.de/kinoprogramm/en/muenchen/kinos/muenchen_mathaeser_der_filmpalast",
+            "art": "programm"
+          },
+          {
+            "datum": "2026-12-04",
+            "zeit": "20:45",
+            "kino": "Museum-Lichtspiele",
+            "fassung": "OV",
+            "url": "https://www.kinoheld.de/kino/muenchen/museum-lichtspiele-muenchen/vorstellung/3735336720",
+            "art": "vorstellung"
+          },
+          {
+            "datum": "2026-12-04",
+            "zeit": "23:00",
+            "kino": "Museum-Lichtspiele",
+            "fassung": "OV",
+            "url": "https://www.kinoheld.de/kino/muenchen/museum-lichtspiele-muenchen/vorstellung/3735336812",
+            "art": "vorstellung"
+          }
+        ]
+      }
+    },
+    "https://www.metacritic.com/movie/november-1963/": {
+      "title": "November 1963",
+      "score": 38,
+      "media": "movie",
+      "release_date": "Dec 4, 2026",
+      "emitted_at": "2026-12-04T06:26:18.089106+00:00",
+      "feed_date": "2026-12-04T06:26:18.089106+00:00",
+      "image": "https://www.metacritic.com/a/img/resize/cb261de04f82d2821e51c346c09d19f0dea6f893/catalog/provider/2/13/2-529d959812f17859c92cb7d6f5493713.jpg?auto=webp&fit=cover&height=288&quality=70&width=192",
+      "detail": {
+        "critic_count": 7,
+        "pos": 0,
+        "user_tbd": true,
+        "image": "https://www.metacritic.com/a/img/resize/af9f02fe7fe78012df3836f477394a8ef98b1b2c/catalog/provider/2/13/2-529d959812f17859c92cb7d6f5493713.jpg?auto=webp&fit=crop&height=675&width=1200",
+        "v": 3
+      },
+      "providers": {
+        "v": 3,
+        "match": true,
+        "summary": {},
+        "tmdb": "1287520",
+        "checked": "2026-12-04"
+      },
+      "trailer": {
+        "v": 3,
+        "key": "8N9e-skJ3hw",
+        "checked": "2026-12-04"
+      }
+    },
+    "https://www.metacritic.com/tv/pride-and-prejudice-2026/": {
+      "title": "Pride and Prejudice (2026)",
+      "score": 68,
+      "media": "tv",
+      "release_date": "Dec 3, 2026",
+      "emitted_at": "2026-12-04T06:26:18.089106+00:00",
+      "feed_date": "2026-12-04T06:26:18.089106+00:00",
+      "image": "https://www.metacritic.com/a/img/resize/44947aceb23cba01bf829c65300a8787195cb58e/catalog/provider/2/2/2-6168b97509a6c32be53685bcf075ef59.jpg?auto=webp&fit=cover&height=288&quality=70&width=192",
+      "detail": {
+        "critic_count": 22,
+        "pos": 64,
+        "user_count": 6,
+        "user_score": 0.8,
+        "image": "https://www.metacritic.com/a/img/resize/751de66a57d817aec1a82260bc61b013bd528c7c/catalog/provider/2/13/2-e4f9811ac62d8d11f707032c35662523.jpg?auto=webp&fit=crop&height=675&width=1200",
+        "v": 3
+      },
+      "providers": {
+        "v": 3,
+        "match": true,
+        "summary": {
+          "flat": [
+            "Netflix"
+          ]
+        },
+        "tmdb": "288672",
+        "checked": "2026-12-04"
+      },
+      "trailer": {
+        "v": 3,
+        "key": "_A8hp6afV-0",
+        "checked": "2026-12-04"
+      }
     }
   },
   "seasons": {
@@ -20164,7 +20558,8 @@
       "ok": true
     },
     "https://www.metacritic.com/tv/the-masked-singer/season-14/": {
-      "first_seen": "2026-11-04"
+      "first_seen": "2026-11-04",
+      "ok": true
     },
     "https://www.metacritic.com/tv/the-quiz-with-balls/season-3/": {
       "first_seen": "2026-11-04",
@@ -20370,7 +20765,8 @@
       "first_seen": "2026-11-16"
     },
     "https://www.metacritic.com/tv/the-mighty-nein/season-2/": {
-      "first_seen": "2026-11-16"
+      "first_seen": "2026-11-16",
+      "ok": true
     },
     "https://www.metacritic.com/tv/the-circle/season-8/": {
       "first_seen": "2026-11-17"
@@ -20493,7 +20889,8 @@
       "first_seen": "2026-12-02"
     },
     "https://www.metacritic.com/tv/the-perfect-couple/season-2/": {
-      "first_seen": "2026-12-02"
+      "first_seen": "2026-12-02",
+      "ok": true
     },
     "https://www.metacritic.com/tv/the-rookie/season-8/": {
       "first_seen": "2026-12-02"
@@ -20514,6 +20911,12 @@
     },
     "https://www.metacritic.com/tv/dance-moms-a-new-era/season-3/": {
       "first_seen": "2026-12-03"
+    },
+    "https://www.metacritic.com/tv/grimsburg/season-3/": {
+      "first_seen": "2026-12-04"
+    },
+    "https://www.metacritic.com/tv/selling-sunset/season-10/": {
+      "first_seen": "2026-12-04"
     }
   }
 }
