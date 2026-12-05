@@ -20919,7 +20919,8 @@
       "first_seen": "2026-11-28"
     },
     "https://www.metacritic.com/tv/death-in-paradise/season-16/": {
-      "first_seen": "2026-11-29"
+      "first_seen": "2026-11-29",
+      "ok": true
     },
     "https://www.metacritic.com/tv/project-runway-canada/season-4/": {
       "first_seen": "2026-11-29"
@@ -20940,13 +20941,16 @@
       "ok": true
     },
     "https://www.metacritic.com/tv/death-and-other-details/season-2/": {
-      "first_seen": "2026-12-02"
+      "first_seen": "2026-12-02",
+      "ok": true
     },
     "https://www.metacritic.com/tv/diners-drive-ins-dives/season-53/": {
-      "first_seen": "2026-12-02"
+      "first_seen": "2026-12-02",
+      "ok": true
     },
     "https://www.metacritic.com/tv/dora/season-4/": {
-      "first_seen": "2026-12-02"
+      "first_seen": "2026-12-02",
+      "ok": true
     },
     "https://www.metacritic.com/tv/duck-dynasty-the-revival/season-2/": {
       "first_seen": "2026-12-02"
