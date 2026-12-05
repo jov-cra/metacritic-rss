@@ -18946,6 +18946,60 @@
         "key": "_A8hp6afV-0",
         "checked": "2026-12-04"
       }
+    },
+    "https://www.metacritic.com/movie/eternal-return/": {
+      "title": "Eternal Return",
+      "score": 47,
+      "media": "movie",
+      "release_date": "Dec 4, 2026",
+      "emitted_at": "2026-12-05T00:16:31.313385+00:00",
+      "feed_date": "2026-12-05T00:16:31.313385+00:00",
+      "image": "https://www.metacritic.com/a/img/resize/d0068960657b4512ab5a7eea7a0a093d3a4037d5/catalog/provider/7/2/7-1757954785.jpg?auto=webp&fit=cover&height=288&quality=70&width=192",
+      "detail": {
+        "critic_count": 5,
+        "pos": 0,
+        "user_tbd": true,
+        "image": "https://www.metacritic.com/a/img/resize/2f7ba5fb9dec38c3770194c10cf93c2c09a06d4d/catalog/provider/7/2/7-1757954775.jpg?auto=webp&fit=crop&height=675&width=1200",
+        "v": 3
+      },
+      "providers": {
+        "v": 3,
+        "match": true,
+        "summary": {},
+        "tmdb": "1125822",
+        "checked": "2026-12-05"
+      },
+      "trailer": {
+        "v": 3,
+        "key": "2iIBYPng3uI",
+        "checked": "2026-12-05"
+      }
+    },
+    "https://www.metacritic.com/movie/long-days-journey-into-night-2025/": {
+      "title": "Long Day's Journey Into Night",
+      "score": 74,
+      "media": "movie",
+      "release_date": "Sep 25, 2026",
+      "emitted_at": "2026-12-05T00:16:31.313385+00:00",
+      "feed_date": "2026-12-05T00:16:31.313385+00:00",
+      "image": "https://www.metacritic.com/a/img/resize/fc0fb85f2eb2e7bf65a74b268ec76163e227bf76/catalog/provider/2/13/2-61a9bc2dfaad82b313ac862684249ba2.jpg?auto=webp&fit=cover&height=288&quality=70&width=192",
+      "detail": {
+        "critic_count": 4,
+        "pos": 100,
+        "user_tbd": true,
+        "image": "https://www.metacritic.com/a/img/resize/ad1fcce34b80a9feb2312599985e1e080fb79ddd/catalog/provider/2/13/2-61a9bc2dfaad82b313ac862684249ba2.jpg?auto=webp&fit=crop&height=675&width=1200",
+        "v": 3
+      },
+      "providers": {
+        "v": 3,
+        "match": false,
+        "checked": "2026-12-05"
+      },
+      "trailer": {
+        "v": 3,
+        "key": null,
+        "no_id": true
+      }
     }
   },
   "seasons": {
@@ -20175,7 +20229,8 @@
       "ok": true
     },
     "https://www.metacritic.com/tv/formula-1-drive-to-survive/season-8/": {
-      "first_seen": "2026-11-04"
+      "first_seen": "2026-11-04",
+      "ok": true
     },
     "https://www.metacritic.com/tv/frieren-beyond-journeys-end/season-2/": {
       "first_seen": "2026-11-04"
