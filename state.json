@@ -19000,6 +19000,46 @@
         "key": null,
         "no_id": true
       }
+    },
+    "https://www.metacritic.com/tv/p-valley/season-3/": {
+      "title": "P-Valley: Season 3",
+      "score": 83,
+      "media": "tv",
+      "release_date": "Dec 4, 2026",
+      "emitted_at": "2026-12-05T09:52:54.424307+00:00",
+      "feed_date": "2026-12-05T09:52:54.424307+00:00",
+      "image": "https://www.metacritic.com/a/img/resize/395a9472f007974cecd777e8b3d0db18034179b4/catalog/provider/2/2/2-c5e1ebc5ed5488c1597378ad49568776.jpg?auto=webp&fit=cover&height=288&quality=70&width=192",
+      "detail": {
+        "critic_count": 4,
+        "pos": 75,
+        "user_tbd": true,
+        "image": "https://www.metacritic.com/a/img/resize/96ec646f58e001be846b53b9a055530da9f9873d/catalog/provider/2/2/2-eb2f95d0e3d0dfb0e22ad34127f22d98.jpg?auto=webp&fit=crop&height=675&width=1200",
+        "v": 3
+      },
+      "providers": {
+        "v": 3,
+        "match": true,
+        "summary": {
+          "flat": [
+            "Lionsgate+"
+          ],
+          "buy_from": 9.99,
+          "buy_at": "Amazon Video",
+          "buy": {
+            "shop": "Apple TV Store",
+            "price": 12.99,
+            "url": null
+          },
+          "older": true
+        },
+        "tmdb": "87017",
+        "checked": "2026-12-05"
+      },
+      "trailer": {
+        "v": 3,
+        "key": "KTQLDaXaZvE",
+        "checked": "2026-12-05"
+      }
     }
   },
   "seasons": {
@@ -19039,11 +19079,6 @@
       "first_seen": "2026-10-17",
       "ok": true,
       "premiere": "Dec 8, 2026"
-    },
-    "https://www.metacritic.com/tv/p-valley/season-3/": {
-      "first_seen": "2026-10-17",
-      "ok": true,
-      "premiere": "Dec 4, 2026"
     },
     "https://www.metacritic.com/tv/silo/season-4/": {
       "first_seen": "2026-10-17",
@@ -20890,16 +20925,19 @@
       "first_seen": "2026-11-29"
     },
     "https://www.metacritic.com/tv/beyond-paradise/season-5/": {
-      "first_seen": "2026-11-30"
+      "first_seen": "2026-11-30",
+      "ok": true
     },
     "https://www.metacritic.com/tv/american-pickers/season-27/": {
       "first_seen": "2026-12-02"
     },
     "https://www.metacritic.com/tv/beyond-the-gates/season-2/": {
-      "first_seen": "2026-12-02"
+      "first_seen": "2026-12-02",
+      "ok": true
     },
     "https://www.metacritic.com/tv/billionaire-island/season-2/": {
-      "first_seen": "2026-12-02"
+      "first_seen": "2026-12-02",
+      "ok": true
     },
     "https://www.metacritic.com/tv/death-and-other-details/season-2/": {
       "first_seen": "2026-12-02"
