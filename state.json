@@ -20873,7 +20873,8 @@
       "ok": true
     },
     "https://www.metacritic.com/tv/ginny-georgia/season-4/": {
-      "first_seen": "2026-11-18"
+      "first_seen": "2026-11-18",
+      "ok": true
     },
     "https://www.metacritic.com/tv/jimmy-kimmel-live/season-25/": {
       "first_seen": "2026-11-18"
@@ -20956,7 +20957,8 @@
       "first_seen": "2026-12-02"
     },
     "https://www.metacritic.com/tv/ghost-adventures/season-30/": {
-      "first_seen": "2026-12-02"
+      "first_seen": "2026-12-02",
+      "ok": true
     },
     "https://www.metacritic.com/tv/gypsy-rose-life-after-lock-up/season-2/": {
       "first_seen": "2026-12-02"
