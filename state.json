@@ -20423,7 +20423,8 @@
       "ok": true
     },
     "https://www.metacritic.com/tv/meet-the-press/season-80/": {
-      "first_seen": "2026-11-04"
+      "first_seen": "2026-11-04",
+      "ok": true
     },
     "https://www.metacritic.com/tv/midsomer-murders/season-25/": {
       "first_seen": "2026-11-04"
@@ -20850,7 +20851,8 @@
       "ok": true
     },
     "https://www.metacritic.com/tv/matlock-2024/season-3/": {
-      "first_seen": "2026-11-16"
+      "first_seen": "2026-11-16",
+      "ok": true
     },
     "https://www.metacritic.com/tv/ncis-sydney/season-4/": {
       "first_seen": "2026-11-16"
