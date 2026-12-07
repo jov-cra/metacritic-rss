@@ -20904,7 +20904,8 @@
       "ok": true
     },
     "https://www.metacritic.com/tv/the-devils-hour/season-3/": {
-      "first_seen": "2026-11-25"
+      "first_seen": "2026-11-25",
+      "ok": true
     },
     "https://www.metacritic.com/tv/the-pitt/season-3/": {
       "first_seen": "2026-11-25"
@@ -21022,6 +21023,9 @@
     },
     "https://www.metacritic.com/tv/rupauls-drag-race/season-19/": {
       "first_seen": "2026-12-04"
+    },
+    "https://www.metacritic.com/tv/art-detectives/season-2/": {
+      "first_seen": "2026-12-07"
     }
   }
 }
