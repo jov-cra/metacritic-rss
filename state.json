@@ -19040,6 +19040,65 @@
         "key": "KTQLDaXaZvE",
         "checked": "2026-12-05"
       }
+    },
+    "https://www.metacritic.com/tv/only-murders-in-the-building/season-6/": {
+      "title": "Only Murders in the Building: Season 6",
+      "score": 69,
+      "media": "tv",
+      "release_date": "Dec 8, 2026",
+      "emitted_at": "2026-12-08T00:51:26.827757+00:00",
+      "feed_date": "2026-12-08T00:51:26.827757+00:00",
+      "image": "https://www.metacritic.com/a/img/resize/2b17d7110a37f85a4f91bb2eca00a70ff27c7154/catalog/provider/2/2/2-9beeb00971763ab51f6243277d53105b.jpg?auto=webp&fit=cover&height=288&quality=70&width=192",
+      "detail": {
+        "critic_count": 7,
+        "pos": 71,
+        "user_tbd": true,
+        "image": "https://www.metacritic.com/a/img/resize/36a33fc8bb1f25c29cfc1b2e5aedd22ec87c5093/catalog/provider/2/2/2-ef74c539b25af89de0b3550a328711f5.jpg?auto=webp&fit=crop&height=675&width=1200",
+        "v": 3
+      },
+      "providers": {
+        "v": 3,
+        "match": true,
+        "summary": {
+          "flat": [
+            "Disney+"
+          ],
+          "older": true
+        },
+        "tmdb": "107113",
+        "checked": "2026-12-08"
+      },
+      "trailer": {
+        "v": 3,
+        "key": "Pqb80zv19V4",
+        "checked": "2026-12-08"
+      }
+    },
+    "https://www.metacritic.com/tv/cb-strike/season-7/": {
+      "title": "C.B. Strike: Season 7",
+      "score": 64,
+      "media": "tv",
+      "release_date": "Dec 6, 2026",
+      "emitted_at": "2026-12-08T00:51:26.827757+00:00",
+      "feed_date": "2026-12-08T00:51:26.827757+00:00",
+      "image": "https://www.metacritic.com/a/img/resize/17283dc9d1253098db7891860df0af7ae6fde532/catalog/provider/2/2/2-87a2624c6c53c2be8afe3252914cd9e6.jpg?auto=webp&fit=cover&height=288&quality=70&width=192",
+      "detail": {
+        "critic_count": 4,
+        "pos": 50,
+        "user_tbd": true,
+        "image": "https://www.metacritic.com/a/img/resize/793600185595d21b9da5b69f6fc6ac50a8a8463b/catalog/provider/2/2/2-ca210657bd1230685087cec1bb1516c0.jpg?auto=webp&fit=crop&height=675&width=1200",
+        "v": 3
+      },
+      "providers": {
+        "v": 3,
+        "match": false,
+        "checked": "2026-12-08"
+      },
+      "trailer": {
+        "v": 3,
+        "key": null,
+        "no_id": true
+      }
     }
   },
   "seasons": {
@@ -19074,11 +19133,6 @@
     },
     "https://www.metacritic.com/tv/miss-scarlet-the-duke/season-7/": {
       "first_seen": "2026-10-17"
-    },
-    "https://www.metacritic.com/tv/only-murders-in-the-building/season-6/": {
-      "first_seen": "2026-10-17",
-      "ok": true,
-      "premiere": "Dec 8, 2026"
     },
     "https://www.metacritic.com/tv/silo/season-4/": {
       "first_seen": "2026-10-17",
@@ -20892,10 +20946,6 @@
     "https://www.metacritic.com/tv/presumed-innocent/season-2/": {
       "first_seen": "2026-11-20"
     },
-    "https://www.metacritic.com/tv/cb-strike/season-7/": {
-      "first_seen": "2026-11-21",
-      "ok": true
-    },
     "https://www.metacritic.com/tv/lil-kev/season-2/": {
       "first_seen": "2026-11-24"
     },
@@ -20989,7 +21039,8 @@
       "first_seen": "2026-12-02"
     },
     "https://www.metacritic.com/tv/the-grand-tour/season-7/": {
-      "first_seen": "2026-12-02"
+      "first_seen": "2026-12-02",
+      "ok": true
     },
     "https://www.metacritic.com/tv/the-perfect-couple/season-2/": {
       "first_seen": "2026-12-02",
