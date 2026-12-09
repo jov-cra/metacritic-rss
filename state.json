@@ -19099,6 +19099,70 @@
         "key": null,
         "no_id": true
       }
+    },
+    "https://www.metacritic.com/movie/the-hunchback-soul-of-paris/": {
+      "title": "The Hunchback, Soul of Paris",
+      "score": 37,
+      "media": "movie",
+      "release_date": "Nov 27, 2026",
+      "emitted_at": "2026-12-09T00:23:42.796241+00:00",
+      "feed_date": "2026-12-09T00:23:42.796241+00:00",
+      "image": "https://www.metacritic.com/a/img/resize/d695bff948746fc70fe5d6c1677567126676e5db/catalog/provider/5/2/5-tt37267166.jpg?auto=webp&fit=cover&height=288&quality=70&width=192",
+      "detail": {
+        "critic_count": 4,
+        "pos": 0,
+        "user_tbd": true,
+        "image": "https://www.metacritic.com/a/img/resize/4372941a7300cb8f35d388ad8c531fb00c5df0be/catalog/provider/7/2/7-1795469602.jpg?auto=webp&fit=crop&height=675&width=1200",
+        "v": 3
+      },
+      "providers": {
+        "v": 3,
+        "match": true,
+        "summary": {
+          "flat": [
+            "Netflix"
+          ]
+        },
+        "tmdb": "1480665",
+        "checked": "2026-12-09"
+      },
+      "trailer": {
+        "v": 3,
+        "key": "eBfPTW1YaAQ",
+        "checked": "2026-12-09"
+      }
+    },
+    "https://www.metacritic.com/movie/seized/": {
+      "title": "Seized",
+      "score": 78,
+      "media": "movie",
+      "release_date": "Nov 6, 2026",
+      "emitted_at": "2026-12-09T00:23:42.796241+00:00",
+      "feed_date": "2026-12-09T00:23:42.796241+00:00",
+      "image": "https://www.metacritic.com/a/img/resize/912852618ee375008bcdff278ed6929249c1dc93/catalog/provider/2/2/2-b9cb601b8eb3ee9d0842a1a34ccd37c8.jpg?auto=webp&fit=cover&height=288&quality=70&width=192",
+      "detail": {
+        "critic_count": 7,
+        "pos": 86,
+        "user_tbd": true,
+        "image": "https://www.metacritic.com/a/img/resize/08459cdc8ec54496d0d32d588ac640954a970f8a/catalog/provider/5/2/5-tt39132432.jpg?auto=webp&fit=crop&height=675&width=1200",
+        "v": 3
+      },
+      "providers": {
+        "v": 3,
+        "match": true,
+        "summary": {
+          "flat": [
+            "HBO Max"
+          ]
+        },
+        "tmdb": "1596266",
+        "checked": "2026-12-09"
+      },
+      "trailer": {
+        "v": 3,
+        "key": "jMkq-h5QF0g",
+        "checked": "2026-12-09"
+      }
     }
   },
   "seasons": {
@@ -21068,7 +21132,8 @@
       "first_seen": "2026-12-03"
     },
     "https://www.metacritic.com/tv/grimsburg/season-3/": {
-      "first_seen": "2026-12-04"
+      "first_seen": "2026-12-04",
+      "ok": true
     },
     "https://www.metacritic.com/tv/selling-sunset/season-10/": {
       "first_seen": "2026-12-04"
