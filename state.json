@@ -19163,6 +19163,38 @@
         "key": "jMkq-h5QF0g",
         "checked": "2026-12-09"
       }
+    },
+    "https://www.metacritic.com/tv/the-murder-of-jonbenet-ramsey/": {
+      "title": "The Murder of JonBenét Ramsey",
+      "score": 54,
+      "media": "tv",
+      "release_date": "Dec 10, 2026",
+      "emitted_at": "2026-12-10T21:28:37.903099+00:00",
+      "feed_date": "2026-12-10T21:28:37.903099+00:00",
+      "image": "https://www.metacritic.com/a/img/resize/ad32ef2614d7194d74d6b6aa0b0e7eaa91b975fb/catalog/provider/2/2/2-1755832ef1f41d8df06936b74845ce6b.jpg?auto=webp&fit=cover&height=288&quality=70&width=192",
+      "detail": {
+        "critic_count": 18,
+        "pos": 39,
+        "user_tbd": true,
+        "image": "https://www.metacritic.com/a/img/resize/b48e5415dc14739ed2008e8b1a8c6dc385f6839a/catalog/provider/2/13/2-e19189e05a7171938bdc1fd1e36d839a.jpg?auto=webp&fit=crop&height=675&width=1200",
+        "v": 3
+      },
+      "providers": {
+        "v": 3,
+        "match": true,
+        "summary": {
+          "flat": [
+            "Netflix"
+          ]
+        },
+        "tmdb": "270596",
+        "checked": "2026-12-10"
+      },
+      "trailer": {
+        "v": 3,
+        "key": "3cSNBmJxHhg",
+        "checked": "2026-12-10"
+      }
     }
   },
   "seasons": {
@@ -21145,7 +21177,8 @@
       "first_seen": "2026-12-04"
     },
     "https://www.metacritic.com/tv/art-detectives/season-2/": {
-      "first_seen": "2026-12-07"
+      "first_seen": "2026-12-07",
+      "ok": true
     },
     "https://www.metacritic.com/tv/i-jack-wright/season-2/": {
       "first_seen": "2026-12-10"

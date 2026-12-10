@@ -5,8 +5,16 @@
 <link>https://www.metacritic.com/</link>
 <description>Metacritic movie &amp; TV releases with a Metascore (any), auto-generated. Trailer links: this product uses the TMDB API but is not endorsed or certified by TMDB.</description>
 <language>en</language>
-<lastBuildDate>Wed, 09 Dec 2026 00:23:42 +0000</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 21:28:37 +0000</lastBuildDate>
 <atom:link href="https://jov-cra.github.io/metacritic-rss/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>[54] The Murder of JonBenét Ramsey (Netflix · Abo)</title>
+<link>https://www.metacritic.com/tv/the-murder-of-jonbenet-ramsey/</link>
+<guid isPermaLink="false">https://www.metacritic.com/tv/the-murder-of-jonbenet-ramsey/</guid>
+<pubDate>Thu, 10 Dec 2026 21:28:37 +0000</pubDate>
+<category>TV</category>
+<description>&lt;img src="https://www.metacritic.com/a/img/resize/b48e5415dc14739ed2008e8b1a8c6dc385f6839a/catalog/provider/2/13/2-e19189e05a7171938bdc1fd1e36d839a.jpg?auto=webp&amp;fit=crop&amp;height=675&amp;width=1200" alt="" /&gt;&lt;br /&gt;18 reviews · 39% positive&lt;br /&gt;Streaming DE (JustWatch, 10.12.2026): im Abo bei Netflix&lt;br /&gt;&lt;a href="https://www.youtube.com/watch?v=3cSNBmJxHhg"&gt;▶ Trailer (YouTube)&lt;/a&gt;</description>
+</item>
 <item>
 <title>[37] The Hunchback, Soul of Paris (Netflix · Abo)</title>
 <link>https://www.metacritic.com/movie/the-hunchback-soul-of-paris/</link>
@@ -3998,14 +4006,6 @@
 <pubDate>Wed, 15 Jul 2026 04:36:19 +0000</pubDate>
 <category>TV</category>
 <description>&lt;img src="https://www.metacritic.com/a/img/resize/440dc9f7acf34e22aa39ce994c23cc581433828d/catalog/provider/2/13/2-07d821a8500958fbdd64662ebbb9bd85.jpg?auto=webp&amp;fit=crop&amp;height=675&amp;width=1200" alt="" /&gt;&lt;br /&gt;13 reviews · 69% positive</description>
-</item>
-<item>
-<title>[74] Ride or Die (TV)</title>
-<link>https://www.metacritic.com/tv/ride-or-die/</link>
-<guid isPermaLink="false">https://www.metacritic.com/tv/ride-or-die/</guid>
-<pubDate>Wed, 15 Jul 2026 01:06:41 +0000</pubDate>
-<category>TV</category>
-<description>&lt;img src="https://www.metacritic.com/a/img/resize/ec26da54cc88c7aadd3b7db01b2925fb8b77b32c/catalog/provider/2/13/2-f0886719cbed93bb5437dfb8dfe669d6.jpg?auto=webp&amp;fit=crop&amp;height=675&amp;width=1200" alt="" /&gt;&lt;br /&gt;7 reviews · 86% positive</description>
 </item>
 </channel>
 </rss>
