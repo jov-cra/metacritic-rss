@@ -19422,6 +19422,77 @@
         "checked": "2026-12-11",
         "shows": []
       }
+    },
+    "https://www.metacritic.com/movie/bad-day/": {
+      "title": "Bad Day",
+      "score": 31,
+      "media": "movie",
+      "release_date": "Dec 11, 2026",
+      "emitted_at": "2026-12-12T04:37:01.169820+00:00",
+      "feed_date": "2026-12-12T04:37:01.169820+00:00",
+      "image": "https://www.metacritic.com/a/img/resize/4ecdecc2a13f2b543a1b8d7b33ee96f95ccf2445/catalog/provider/7/2/7-1793899389.jpg?auto=webp&fit=cover&height=288&quality=70&width=192",
+      "detail": {
+        "critic_count": 8,
+        "pos": 0,
+        "user_tbd": true,
+        "image": "https://www.metacritic.com/a/img/resize/bc568da322e75ce1af70dee737ae3c3853e9a065/catalog/provider/5/2/5-tt37593192.jpg?auto=webp&fit=crop&height=675&width=1200",
+        "v": 3
+      },
+      "providers": {
+        "v": 3,
+        "match": true,
+        "summary": {
+          "flat": [
+            "Netflix"
+          ]
+        },
+        "tmdb": "1515392",
+        "checked": "2026-12-12"
+      },
+      "trailer": {
+        "v": 3,
+        "key": "zHSYXDLH4io",
+        "checked": "2026-12-12"
+      }
+    },
+    "https://www.metacritic.com/movie/george-michael-the-faith-tour/": {
+      "title": "George Michael: The Faith Tour",
+      "score": 92,
+      "media": "movie",
+      "release_date": "Dec 11, 2026",
+      "emitted_at": "2026-12-12T04:37:01.169820+00:00",
+      "feed_date": "2026-12-12T04:37:01.169820+00:00",
+      "image": "https://www.metacritic.com/a/img/resize/551644c8feeee6c461f78eceec0f60136b0499dc/catalog/provider/5/2/5-tt40564737.jpg?auto=webp&fit=cover&height=288&quality=70&width=192",
+      "detail": {
+        "critic_count": 4,
+        "pos": 100,
+        "user_tbd": true,
+        "image": "https://www.metacritic.com/a/img/resize/a04f5e9be2a29b97f88078e155a7d9b0c9cfc1f0/catalog/provider/2/2/2-9d7fb924b4a2cc0c23bd0c963ace6c40.jpg?auto=webp&fit=crop&height=675&width=1200",
+        "v": 3
+      },
+      "providers": {
+        "v": 3,
+        "match": true,
+        "summary": {
+          "cinema": true
+        },
+        "tmdb": "1649403",
+        "titles": [
+          "George Michael: The Faith Tour"
+        ],
+        "year": 2026,
+        "checked": "2026-12-12"
+      },
+      "trailer": {
+        "v": 3,
+        "key": "H_NwyHRY9yk",
+        "checked": "2026-12-12"
+      },
+      "kino": {
+        "v": 1,
+        "checked": "2026-12-12",
+        "shows": []
+      }
     }
   },
   "seasons": {
@@ -20721,19 +20792,24 @@
       "first_seen": "2026-11-04"
     },
     "https://www.metacritic.com/tv/jellystone!/season-4/": {
-      "first_seen": "2026-11-04"
+      "first_seen": "2026-11-04",
+      "ok": true
     },
     "https://www.metacritic.com/tv/jeopardy!/season-44/": {
-      "first_seen": "2026-11-04"
+      "first_seen": "2026-11-04",
+      "ok": true
     },
     "https://www.metacritic.com/tv/jeopardy!/season-45/": {
-      "first_seen": "2026-11-04"
+      "first_seen": "2026-11-04",
+      "ok": true
     },
     "https://www.metacritic.com/tv/jujutsu-kaisen/season-3/": {
-      "first_seen": "2026-11-04"
+      "first_seen": "2026-11-04",
+      "ok": true
     },
     "https://www.metacritic.com/tv/jurassic-world-chaos-theory/season-4/": {
-      "first_seen": "2026-11-04"
+      "first_seen": "2026-11-04",
+      "ok": true
     },
     "https://www.metacritic.com/tv/kapamilya-deal-or-no-deal/season-6/": {
       "first_seen": "2026-11-04"
@@ -21261,7 +21337,8 @@
       "ok": true
     },
     "https://www.metacritic.com/tv/jimmy-kimmel-live/season-25/": {
-      "first_seen": "2026-11-18"
+      "first_seen": "2026-11-18",
+      "ok": true
     },
     "https://www.metacritic.com/tv/wild-cards/season-4/": {
       "first_seen": "2026-11-18",
