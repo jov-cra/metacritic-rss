@@ -19493,6 +19493,142 @@
         "checked": "2026-12-12",
         "shows": []
       }
+    },
+    "https://www.metacritic.com/movie/straight-circle/": {
+      "title": "Straight Circle",
+      "score": 63,
+      "media": "movie",
+      "release_date": "Dec 11, 2026",
+      "emitted_at": "2026-12-12T21:07:30.287548+00:00",
+      "feed_date": "2026-12-12T21:07:30.287548+00:00",
+      "image": "https://www.metacritic.com/a/img/resize/ee901fc5d4b795f126d3ab3e1c07d03083c15fe6/catalog/provider/7/2/7-1788972129.jpg?auto=webp&fit=cover&height=288&quality=70&width=192",
+      "detail": {
+        "critic_count": 6,
+        "pos": 67,
+        "user_tbd": true,
+        "image": "https://www.metacritic.com/a/img/resize/5ed46d18936811e4810d4d37c527368905f4a038/catalog/provider/5/2/5-tt29630535.jpg?auto=webp&fit=crop&height=675&width=1200",
+        "v": 3
+      },
+      "providers": {
+        "v": 3,
+        "match": false,
+        "checked": "2026-12-12"
+      },
+      "trailer": {
+        "v": 3,
+        "key": null,
+        "no_id": true
+      }
+    },
+    "https://www.metacritic.com/movie/zero-ad-the-birth-of-christ/": {
+      "title": "Zero A.D.: The Birth of Christ",
+      "score": 28,
+      "media": "movie",
+      "release_date": "Dec 11, 2026",
+      "emitted_at": "2026-12-12T21:07:30.287548+00:00",
+      "feed_date": "2026-12-12T21:07:30.287548+00:00",
+      "image": "https://www.metacritic.com/a/img/resize/4894803aebefc8446a31f27b8b3245156b8c00e6/catalog/provider/5/2/5-tt34491649.jpg?auto=webp&fit=cover&height=288&quality=70&width=192",
+      "detail": {
+        "critic_count": 4,
+        "pos": 0,
+        "user_tbd": true,
+        "image": "https://www.metacritic.com/a/img/resize/220d227709379520b7a3ab39b74f8e11bdf9771d/catalog/provider/2/13/2-e6104a767962dbf79ef2f58648b9ea13.jpg?auto=webp&fit=crop&height=675&width=1200",
+        "v": 3
+      },
+      "providers": {
+        "v": 3,
+        "match": false,
+        "checked": "2026-12-12"
+      },
+      "trailer": {
+        "v": 3,
+        "key": null,
+        "no_id": true
+      }
+    },
+    "https://www.metacritic.com/movie/jean-michel-basquiat/": {
+      "title": "Jean-Michel Basquiat",
+      "score": 54,
+      "media": "movie",
+      "release_date": "Dec 11, 2026",
+      "emitted_at": "2026-12-12T21:07:30.287548+00:00",
+      "feed_date": "2026-12-12T21:07:30.287548+00:00",
+      "image": "https://www.metacritic.com/a/img/resize/6d73e527d8bba4fa152fa0876eee23969032e89e/catalog/provider/5/2/5-tt36957857.jpg?auto=webp&fit=cover&height=288&quality=70&width=192",
+      "detail": {
+        "critic_count": 5,
+        "user_tbd": true,
+        "image": "https://www.metacritic.com/a/img/resize/0947aa78160b1316385774b15011ced5399c2e37/catalog/provider/7/2/7-1794501008.jpg?auto=webp&fit=crop&height=675&width=1200",
+        "v": 3
+      },
+      "providers": {
+        "v": 3,
+        "match": false,
+        "checked": "2026-12-12"
+      },
+      "trailer": {
+        "v": 3,
+        "key": null,
+        "no_id": true
+      }
+    },
+    "https://www.metacritic.com/movie/union-town/": {
+      "title": "Union Town",
+      "score": 83,
+      "media": "movie",
+      "release_date": "Dec 9, 2026",
+      "emitted_at": "2026-12-12T21:07:30.287548+00:00",
+      "feed_date": "2026-12-12T21:07:30.287548+00:00",
+      "image": "https://www.metacritic.com/a/img/resize/11029c02d89b73d515f19c961ef58130d65dfb03/catalog/provider/7/2/7-1797090632.jpg?auto=webp&fit=cover&height=288&quality=70&width=192",
+      "detail": {
+        "critic_count": 8,
+        "pos": 100,
+        "user_tbd": true,
+        "image": "https://www.metacritic.com/a/img/resize/98e21d566ce786a217cbe056ae09a3c693052042/catalog/provider/5/2/5-tt40792103.jpg?auto=webp&fit=crop&height=675&width=1200",
+        "v": 3
+      },
+      "providers": {
+        "v": 3,
+        "match": false,
+        "checked": "2026-12-12"
+      },
+      "trailer": {
+        "v": 3,
+        "key": null,
+        "no_id": true
+      }
+    },
+    "https://www.metacritic.com/tv/timberlake/": {
+      "title": "TIMBERLAKE",
+      "score": 62,
+      "media": "tv",
+      "release_date": "Dec 11, 2026",
+      "emitted_at": "2026-12-12T21:07:30.287548+00:00",
+      "feed_date": "2026-12-12T21:07:30.287548+00:00",
+      "image": "https://www.metacritic.com/a/img/resize/82f2181ed0396950af2deeeaa1425e039e5d444e/catalog/provider/2/2/2-4fec469c572fcd9709dd576172ad920f.jpg?auto=webp&fit=cover&height=288&quality=70&width=192",
+      "detail": {
+        "critic_count": 4,
+        "pos": 50,
+        "user_count": 4,
+        "user_score": 8.0,
+        "image": "https://www.metacritic.com/a/img/resize/f98b8898556682058992b90ec7122ecfe5c68767/catalog/provider/7/2/7-1796078458.jpg?auto=webp&fit=crop&height=675&width=1200",
+        "v": 3
+      },
+      "providers": {
+        "v": 3,
+        "match": true,
+        "summary": {
+          "flat": [
+            "Apple TV"
+          ]
+        },
+        "tmdb": "343253",
+        "checked": "2026-12-12"
+      },
+      "trailer": {
+        "v": 3,
+        "key": "sDMNuKvCXOc",
+        "checked": "2026-12-12"
+      }
     }
   },
   "seasons": {
@@ -20923,13 +21059,16 @@
       "ok": true
     },
     "https://www.metacritic.com/tv/prehistoric-planet/season-3/": {
-      "first_seen": "2026-11-04"
+      "first_seen": "2026-11-04",
+      "ok": true
     },
     "https://www.metacritic.com/tv/professor-t/season-5/": {
-      "first_seen": "2026-11-04"
+      "first_seen": "2026-11-04",
+      "ok": true
     },
     "https://www.metacritic.com/tv/project-runway-canada/season-3/": {
-      "first_seen": "2026-11-04"
+      "first_seen": "2026-11-04",
+      "ok": true
     },
     "https://www.metacritic.com/tv/queer-eye-2018/season-10/": {
       "first_seen": "2026-11-04",
@@ -21348,7 +21487,8 @@
       "first_seen": "2026-11-20"
     },
     "https://www.metacritic.com/tv/presumed-innocent/season-2/": {
-      "first_seen": "2026-11-20"
+      "first_seen": "2026-11-20",
+      "ok": true
     },
     "https://www.metacritic.com/tv/lil-kev/season-2/": {
       "first_seen": "2026-11-24"
@@ -21382,7 +21522,8 @@
       "ok": true
     },
     "https://www.metacritic.com/tv/project-runway-canada/season-4/": {
-      "first_seen": "2026-11-29"
+      "first_seen": "2026-11-29",
+      "ok": true
     },
     "https://www.metacritic.com/tv/beyond-paradise/season-5/": {
       "first_seen": "2026-11-30",
@@ -21431,7 +21572,8 @@
       "first_seen": "2026-12-02"
     },
     "https://www.metacritic.com/tv/project-runway/season-21/": {
-      "first_seen": "2026-12-02"
+      "first_seen": "2026-12-02",
+      "ok": true
     },
     "https://www.metacritic.com/tv/red-dwarf/season-14/": {
       "first_seen": "2026-12-02"
