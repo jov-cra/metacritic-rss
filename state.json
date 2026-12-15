@@ -20879,7 +20879,8 @@
       "ok": true
     },
     "https://www.metacritic.com/tv/gutfeld!/season-6/": {
-      "first_seen": "2026-11-04"
+      "first_seen": "2026-11-04",
+      "ok": true
     },
     "https://www.metacritic.com/tv/had-i-not-seen-the-sun/season-2/": {
       "first_seen": "2026-11-04"
@@ -21633,6 +21634,30 @@
     },
     "https://www.metacritic.com/tv/i-jack-wright/season-2/": {
       "first_seen": "2026-12-10"
+    },
+    "https://www.metacritic.com/tv/a-knight-of-the-seven-kingdoms/season-2/": {
+      "first_seen": "2026-12-15"
+    },
+    "https://www.metacritic.com/tv/ballard/season-2/": {
+      "first_seen": "2026-12-15"
+    },
+    "https://www.metacritic.com/tv/hell-motel/season-2/": {
+      "first_seen": "2026-12-15"
+    },
+    "https://www.metacritic.com/tv/i-love-la/season-2/": {
+      "first_seen": "2026-12-15"
+    },
+    "https://www.metacritic.com/tv/lynley/season-2/": {
+      "first_seen": "2026-12-15"
+    },
+    "https://www.metacritic.com/tv/my-next-guest-needs-no-introduction-with-david-letterman/season-7/": {
+      "first_seen": "2026-12-15"
+    },
+    "https://www.metacritic.com/tv/the-morning-show/season-5/": {
+      "first_seen": "2026-12-15"
+    },
+    "https://www.metacritic.com/tv/the-walking-dead-daryl-dixon/season-3/": {
+      "first_seen": "2026-12-15"
     }
   }
 }
