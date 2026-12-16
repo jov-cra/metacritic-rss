@@ -19629,6 +19629,65 @@
         "key": "sDMNuKvCXOc",
         "checked": "2026-12-12"
       }
+    },
+    "https://www.metacritic.com/movie/to-hold-a-mountain/": {
+      "title": "To Hold a Mountain",
+      "score": 75,
+      "media": "movie",
+      "release_date": "Dec 16, 2026",
+      "emitted_at": "2026-12-16T06:48:58.577768+00:00",
+      "feed_date": "2026-12-16T06:48:58.577768+00:00",
+      "image": "https://www.metacritic.com/a/img/resize/1d5a584be8dde1a4c1db484b0ef1ba90d3a117b1/catalog/provider/5/2/5-tt39150043.jpg?auto=webp&fit=cover&height=288&quality=70&width=192",
+      "detail": {
+        "critic_count": 4,
+        "pos": 75,
+        "user_tbd": true,
+        "image": "https://www.metacritic.com/a/img/resize/02778704ea75a4e88ea2c650ce2bbbf16feaadd6/catalog/provider/5/2/5-tt39150043.jpg?auto=webp&fit=crop&height=675&width=1200",
+        "v": 3
+      },
+      "providers": {
+        "v": 3,
+        "match": false,
+        "checked": "2026-12-16"
+      },
+      "trailer": {
+        "v": 3,
+        "key": null,
+        "no_id": true
+      }
+    },
+    "https://www.metacritic.com/tv/sunshine-girls/": {
+      "title": "Sunshine Girls",
+      "score": 40,
+      "media": "tv",
+      "release_date": "Dec 15, 2026",
+      "emitted_at": "2026-12-16T06:48:58.577768+00:00",
+      "feed_date": "2026-12-16T06:48:58.577768+00:00",
+      "image": "https://www.metacritic.com/a/img/resize/e09c9fe3a94b78582d03f09c02423808bf7fb06d/catalog/provider/2/2/2-7361860d4404adbc160aadd5bb624703.jpg?auto=webp&fit=cover&height=288&quality=70&width=192",
+      "detail": {
+        "critic_count": 4,
+        "pos": 0,
+        "user_tbd": true,
+        "image": "https://www.metacritic.com/a/img/resize/4848664a312de85b542fc4a46cb85cd2ca4cd7ef/catalog/provider/2/13/2-f0e88802c1d870ee8468759e6dc961bf.jpg?auto=webp&fit=crop&height=675&width=1200",
+        "v": 3
+      },
+      "providers": {
+        "v": 3,
+        "match": true,
+        "summary": {
+          "flat": [
+            "Netflix",
+            "Netflix Kids"
+          ]
+        },
+        "tmdb": "331822",
+        "checked": "2026-12-16"
+      },
+      "trailer": {
+        "v": 3,
+        "key": "K6QAxqjr_0s",
+        "checked": "2026-12-16"
+      }
     }
   },
   "seasons": {
@@ -21658,6 +21717,9 @@
     },
     "https://www.metacritic.com/tv/the-walking-dead-daryl-dixon/season-3/": {
       "first_seen": "2026-12-15"
+    },
+    "https://www.metacritic.com/tv/taskmaster/season-22/": {
+      "first_seen": "2026-12-16"
     }
   }
 }

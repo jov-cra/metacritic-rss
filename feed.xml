@@ -5,8 +5,24 @@
 <link>https://www.metacritic.com/</link>
 <description>Metacritic movie &amp; TV releases with a Metascore (any), auto-generated. Trailer links: this product uses the TMDB API but is not endorsed or certified by TMDB.</description>
 <language>en</language>
-<lastBuildDate>Sat, 12 Dec 2026 21:07:30 +0000</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 06:48:58 +0000</lastBuildDate>
 <atom:link href="https://jov-cra.github.io/metacritic-rss/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>[40] Sunshine Girls (Netflix, Netflix Kids · Abo)</title>
+<link>https://www.metacritic.com/tv/sunshine-girls/</link>
+<guid isPermaLink="false">https://www.metacritic.com/tv/sunshine-girls/</guid>
+<pubDate>Wed, 16 Dec 2026 06:48:58 +0000</pubDate>
+<category>TV</category>
+<description>&lt;img src="https://www.metacritic.com/a/img/resize/4848664a312de85b542fc4a46cb85cd2ca4cd7ef/catalog/provider/2/13/2-f0e88802c1d870ee8468759e6dc961bf.jpg?auto=webp&amp;fit=crop&amp;height=675&amp;width=1200" alt="" /&gt;&lt;br /&gt;4 reviews · 0% positive&lt;br /&gt;Streaming DE (JustWatch, 16.12.2026): im Abo bei Netflix, Netflix Kids&lt;br /&gt;&lt;a href="https://www.youtube.com/watch?v=K6QAxqjr_0s"&gt;▶ Trailer (YouTube)&lt;/a&gt;</description>
+</item>
+<item>
+<title>[75] To Hold a Mountain (Movie)</title>
+<link>https://www.metacritic.com/movie/to-hold-a-mountain/</link>
+<guid isPermaLink="false">https://www.metacritic.com/movie/to-hold-a-mountain/</guid>
+<pubDate>Wed, 16 Dec 2026 06:48:58 +0000</pubDate>
+<category>Movie</category>
+<description>&lt;img src="https://www.metacritic.com/a/img/resize/02778704ea75a4e88ea2c650ce2bbbf16feaadd6/catalog/provider/5/2/5-tt39150043.jpg?auto=webp&amp;fit=crop&amp;height=675&amp;width=1200" alt="" /&gt;&lt;br /&gt;4 reviews · 75% positive</description>
+</item>
 <item>
 <title>[62] TIMBERLAKE (Apple TV · Abo)</title>
 <link>https://www.metacritic.com/tv/timberlake/</link>
@@ -3990,22 +4006,6 @@
 <pubDate>Fri, 24 Jul 2026 01:18:44 +0000</pubDate>
 <category>Movie</category>
 <description>&lt;img src="https://www.metacritic.com/a/img/resize/a10b84646ab587309f99cd363279f5f9b1af2073/catalog/provider/2/13/2-44d7d8b7e0c933aa76f6af7b4d4b3756.jpg?auto=webp&amp;fit=crop&amp;height=675&amp;width=1200" alt="" /&gt;&lt;br /&gt;14 reviews · 57% positive</description>
-</item>
-<item>
-<title>[44] Her Private Hell (Movie)</title>
-<link>https://www.metacritic.com/movie/her-private-hell/</link>
-<guid isPermaLink="false">https://www.metacritic.com/movie/her-private-hell/</guid>
-<pubDate>Fri, 24 Jul 2026 01:18:44 +0000</pubDate>
-<category>Movie</category>
-<description>&lt;img src="https://www.metacritic.com/a/img/resize/d98d0f4894cdec75647b9318e9c2f0eda06ca9a5/catalog/provider/7/2/7-1778642843.jpg?auto=webp&amp;fit=crop&amp;height=675&amp;width=1200" alt="" /&gt;&lt;br /&gt;27 reviews · 37% positive</description>
-</item>
-<item>
-<title>[85] Hadestown: The Musical (Movie)</title>
-<link>https://www.metacritic.com/movie/hadestown-the-musical/</link>
-<guid isPermaLink="false">https://www.metacritic.com/movie/hadestown-the-musical/</guid>
-<pubDate>Fri, 24 Jul 2026 01:18:44 +0000</pubDate>
-<category>Movie</category>
-<description>&lt;img src="https://www.metacritic.com/a/img/resize/03084364d4aaf9593678bc0bee588694431c9e3f/catalog/provider/7/2/7-1784824527.jpg?auto=webp&amp;fit=crop&amp;height=675&amp;width=1200" alt="" /&gt;&lt;br /&gt;4 reviews · 100% positive</description>
 </item>
 </channel>
 </rss>
