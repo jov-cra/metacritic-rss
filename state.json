@@ -19688,6 +19688,37 @@
         "key": "K6QAxqjr_0s",
         "checked": "2026-12-16"
       }
+    },
+    "https://www.metacritic.com/tv/unaccustomed-earth/": {
+      "title": "Unaccustomed Earth",
+      "score": 50,
+      "media": "tv",
+      "release_date": "Dec 17, 2026",
+      "emitted_at": "2026-12-17T14:41:16.619406+00:00",
+      "feed_date": "2026-12-17T14:41:16.619406+00:00",
+      "image": "https://www.metacritic.com/a/img/resize/759f60708d34e5ebb2a54614b5282858a6d06762/catalog/provider/2/2/2-4f454ebe0fd17701db66eba670b0744f.jpg?auto=webp&fit=cover&height=288&quality=70&width=192",
+      "detail": {
+        "critic_count": 4,
+        "user_tbd": true,
+        "image": "https://www.metacritic.com/a/img/resize/5b5db7333b3af46911a01acb6ebdb3db5af85eb3/catalog/provider/2/13/2-78100c5b8fdc0807693ca744dd348fb2.jpg?auto=webp&fit=crop&height=675&width=1200",
+        "v": 3
+      },
+      "providers": {
+        "v": 3,
+        "match": true,
+        "summary": {
+          "flat": [
+            "Netflix"
+          ]
+        },
+        "tmdb": "289729",
+        "checked": "2026-12-17"
+      },
+      "trailer": {
+        "v": 3,
+        "key": "2UUB54kGsKM",
+        "checked": "2026-12-17"
+      }
     }
   },
   "seasons": {

@@ -5,8 +5,16 @@
 <link>https://www.metacritic.com/</link>
 <description>Metacritic movie &amp; TV releases with a Metascore (any), auto-generated. Trailer links: this product uses the TMDB API but is not endorsed or certified by TMDB.</description>
 <language>en</language>
-<lastBuildDate>Wed, 16 Dec 2026 06:48:58 +0000</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 14:41:16 +0000</lastBuildDate>
 <atom:link href="https://jov-cra.github.io/metacritic-rss/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>[50] Unaccustomed Earth (Netflix · Abo)</title>
+<link>https://www.metacritic.com/tv/unaccustomed-earth/</link>
+<guid isPermaLink="false">https://www.metacritic.com/tv/unaccustomed-earth/</guid>
+<pubDate>Thu, 17 Dec 2026 14:41:16 +0000</pubDate>
+<category>TV</category>
+<description>&lt;img src="https://www.metacritic.com/a/img/resize/5b5db7333b3af46911a01acb6ebdb3db5af85eb3/catalog/provider/2/13/2-78100c5b8fdc0807693ca744dd348fb2.jpg?auto=webp&amp;fit=crop&amp;height=675&amp;width=1200" alt="" /&gt;&lt;br /&gt;4 reviews&lt;br /&gt;Streaming DE (JustWatch, 17.12.2026): im Abo bei Netflix&lt;br /&gt;&lt;a href="https://www.youtube.com/watch?v=2UUB54kGsKM"&gt;▶ Trailer (YouTube)&lt;/a&gt;</description>
+</item>
 <item>
 <title>[40] Sunshine Girls (Netflix, Netflix Kids · Abo)</title>
 <link>https://www.metacritic.com/tv/sunshine-girls/</link>
@@ -3998,14 +4006,6 @@
 <pubDate>Fri, 24 Jul 2026 01:18:44 +0000</pubDate>
 <category>Movie</category>
 <description>&lt;img src="https://www.metacritic.com/a/img/resize/ff429532601b83fbe9f4e9b0843ed7e2f2c55e3c/catalog/provider/7/2/7-1771357449.jpg?auto=webp&amp;fit=crop&amp;height=675&amp;width=1200" alt="" /&gt;&lt;br /&gt;16 reviews · 25% positive</description>
-</item>
-<item>
-<title>[58] Motor City (Movie)</title>
-<link>https://www.metacritic.com/movie/motor-city/</link>
-<guid isPermaLink="false">https://www.metacritic.com/movie/motor-city/</guid>
-<pubDate>Fri, 24 Jul 2026 01:18:44 +0000</pubDate>
-<category>Movie</category>
-<description>&lt;img src="https://www.metacritic.com/a/img/resize/a10b84646ab587309f99cd363279f5f9b1af2073/catalog/provider/2/13/2-44d7d8b7e0c933aa76f6af7b4d4b3756.jpg?auto=webp&amp;fit=crop&amp;height=675&amp;width=1200" alt="" /&gt;&lt;br /&gt;14 reviews · 57% positive</description>
 </item>
 </channel>
 </rss>
