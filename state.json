@@ -21635,7 +21635,8 @@
       "first_seen": "2026-12-02"
     },
     "https://www.metacritic.com/tv/love-island-uk/season-12/": {
-      "first_seen": "2026-12-02"
+      "first_seen": "2026-12-02",
+      "ok": true
     },
     "https://www.metacritic.com/tv/my-life-with-the-walter-boys/season-3/": {
       "first_seen": "2026-12-02"
@@ -21712,7 +21713,8 @@
       "first_seen": "2026-12-15"
     },
     "https://www.metacritic.com/tv/lynley/season-2/": {
-      "first_seen": "2026-12-15"
+      "first_seen": "2026-12-15",
+      "ok": true
     },
     "https://www.metacritic.com/tv/my-next-guest-needs-no-introduction-with-david-letterman/season-7/": {
       "first_seen": "2026-12-15"
