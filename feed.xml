@@ -5,8 +5,16 @@
 <link>https://www.metacritic.com/</link>
 <description>Metacritic movie &amp; TV releases with a Metascore (any), auto-generated. Trailer links: this product uses the TMDB API but is not endorsed or certified by TMDB.</description>
 <language>en</language>
-<lastBuildDate>Thu, 17 Dec 2026 14:41:16 +0000</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 20:04:17 +0000</lastBuildDate>
 <atom:link href="https://jov-cra.github.io/metacritic-rss/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>[57] Give Me Some Sugah (Movie)</title>
+<link>https://www.metacritic.com/movie/give-me-some-sugah/</link>
+<guid isPermaLink="false">https://www.metacritic.com/movie/give-me-some-sugah/</guid>
+<pubDate>Thu, 17 Dec 2026 20:04:17 +0000</pubDate>
+<category>Movie</category>
+<description>&lt;img src="https://www.metacritic.com/a/img/resize/3c5425d00eda7dbceb19b9676bcafff70f9a79d1/catalog/provider/5/2/5-tt38884617.jpg?auto=webp&amp;fit=crop&amp;height=675&amp;width=1200" alt="" /&gt;&lt;br /&gt;5 reviews · 40% positive</description>
+</item>
 <item>
 <title>[50] Unaccustomed Earth (Netflix · Abo)</title>
 <link>https://www.metacritic.com/tv/unaccustomed-earth/</link>
@@ -3998,14 +4006,6 @@
 <pubDate>Fri, 24 Jul 2026 01:18:44 +0000</pubDate>
 <category>Movie</category>
 <description>&lt;img src="https://www.metacritic.com/a/img/resize/96b8b1399348408b71f5933c595d007e94e084bb/catalog/provider/5/2/5-tt38551209.jpg?auto=webp&amp;fit=crop&amp;height=675&amp;width=1200" alt="" /&gt;&lt;br /&gt;17 reviews · 24% positive</description>
-</item>
-<item>
-<title>[46] Rosebush Pruning (Movie)</title>
-<link>https://www.metacritic.com/movie/rosebush-pruning/</link>
-<guid isPermaLink="false">https://www.metacritic.com/movie/rosebush-pruning/</guid>
-<pubDate>Fri, 24 Jul 2026 01:18:44 +0000</pubDate>
-<category>Movie</category>
-<description>&lt;img src="https://www.metacritic.com/a/img/resize/ff429532601b83fbe9f4e9b0843ed7e2f2c55e3c/catalog/provider/7/2/7-1771357449.jpg?auto=webp&amp;fit=crop&amp;height=675&amp;width=1200" alt="" /&gt;&lt;br /&gt;16 reviews · 25% positive</description>
 </item>
 </channel>
 </rss>

@@ -19719,6 +19719,32 @@
         "key": "2UUB54kGsKM",
         "checked": "2026-12-17"
       }
+    },
+    "https://www.metacritic.com/movie/give-me-some-sugah/": {
+      "title": "Give Me Some Sugah",
+      "score": 57,
+      "media": "movie",
+      "release_date": "Dec 16, 2026",
+      "emitted_at": "2026-12-17T20:04:17.053831+00:00",
+      "feed_date": "2026-12-17T20:04:17.053831+00:00",
+      "image": "https://www.metacritic.com/a/img/resize/05699b00f2edc105a5962f0bca4581057ed89440/catalog/provider/5/2/5-tt38884617.jpg?auto=webp&fit=cover&height=288&quality=70&width=192",
+      "detail": {
+        "critic_count": 5,
+        "pos": 40,
+        "user_tbd": true,
+        "image": "https://www.metacritic.com/a/img/resize/3c5425d00eda7dbceb19b9676bcafff70f9a79d1/catalog/provider/5/2/5-tt38884617.jpg?auto=webp&fit=crop&height=675&width=1200",
+        "v": 3
+      },
+      "providers": {
+        "v": 3,
+        "match": false,
+        "checked": "2026-12-17"
+      },
+      "trailer": {
+        "v": 3,
+        "key": null,
+        "no_id": true
+      }
     }
   },
   "seasons": {
