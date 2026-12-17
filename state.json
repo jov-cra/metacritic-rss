@@ -19698,7 +19698,8 @@
     },
     "https://www.metacritic.com/tv/common-side-effects/season-2/": {
       "first_seen": "2026-10-17",
-      "ok": true
+      "ok": true,
+      "gave_up": true
     },
     "https://www.metacritic.com/tv/emily-in-paris/season-6/": {
       "first_seen": "2026-10-17",
@@ -19730,7 +19731,8 @@
     },
     "https://www.metacritic.com/tv/star-wars-ahsoka/season-2/": {
       "first_seen": "2026-10-17",
-      "ok": true
+      "ok": true,
+      "gave_up": true
     },
     "https://www.metacritic.com/tv/the-chosen/season-6/": {
       "first_seen": "2026-10-17",
@@ -19745,12 +19747,14 @@
     "https://www.metacritic.com/tv/the-madame-blanc-mysteries/season-5/": {
       "first_seen": "2026-10-17",
       "ok": true,
-      "premiere": "Dec 15, 2025"
+      "premiere": "Dec 15, 2025",
+      "gave_up": true
     },
     "https://www.metacritic.com/tv/the-rainmaker/season-2/": {
       "first_seen": "2026-10-17",
       "ok": true,
-      "premiere": "Oct 16, 2026"
+      "premiere": "Oct 16, 2026",
+      "gave_up": true
     },
     "https://www.metacritic.com/tv/the-rookie/season-9/": {
       "first_seen": "2026-10-17",
@@ -21469,7 +21473,8 @@
       "ok": true
     },
     "https://www.metacritic.com/tv/its-florida-man/season-3/": {
-      "first_seen": "2026-11-11"
+      "first_seen": "2026-11-11",
+      "ok": true
     },
     "https://www.metacritic.com/tv/overcompensating/season-2/": {
       "first_seen": "2026-11-11",
@@ -21723,6 +21728,15 @@
     },
     "https://www.metacritic.com/tv/martin-scorsese-presents-the-saints/season-3/": {
       "first_seen": "2026-12-16"
+    },
+    "https://www.metacritic.com/tv/free-bert/season-2/": {
+      "first_seen": "2026-12-17"
+    },
+    "https://www.metacritic.com/tv/irish-blood/season-2/": {
+      "first_seen": "2026-12-17"
+    },
+    "https://www.metacritic.com/tv/the-lincoln-lawyer-2022/season-5/": {
+      "first_seen": "2026-12-17"
     }
   }
 }
