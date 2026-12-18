@@ -19745,6 +19745,323 @@
         "key": null,
         "no_id": true
       }
+    },
+    "https://www.metacritic.com/movie/tutu/": {
+      "title": "Tutu",
+      "score": 80,
+      "media": "movie",
+      "release_date": "Dec 18, 2026",
+      "emitted_at": "2026-12-18T01:03:01.243758+00:00",
+      "feed_date": "2026-12-18T01:03:01.243758+00:00",
+      "image": "https://www.metacritic.com/a/img/resize/c66cd2476eb848496ed5700c91a24afdb7496f27/catalog/provider/5/2/5-tt39382862.jpg?auto=webp&fit=cover&height=288&quality=70&width=192",
+      "detail": {
+        "critic_count": 4,
+        "pos": 100,
+        "user_tbd": true,
+        "image": "https://www.metacritic.com/a/img/resize/9b1624e3d2fd27ef81096fce07f7d100b15f7b27/catalog/provider/7/2/7-1797262768.jpg?auto=webp&fit=crop&height=675&width=1200",
+        "v": 3
+      },
+      "providers": {
+        "v": 3,
+        "match": false,
+        "checked": "2026-12-18"
+      },
+      "trailer": {
+        "v": 3,
+        "key": null,
+        "no_id": true
+      }
+    },
+    "https://www.metacritic.com/movie/mothers-pride/": {
+      "title": "Mother's Pride",
+      "score": 39,
+      "media": "movie",
+      "release_date": "Dec 18, 2026",
+      "emitted_at": "2026-12-18T01:03:01.243758+00:00",
+      "feed_date": "2026-12-18T01:03:01.243758+00:00",
+      "image": "https://www.metacritic.com/a/img/resize/3c2b4c433e3681477603d80e4ec19d04ca4d3fc6/catalog/provider/5/2/5-tt32569057.jpg?auto=webp&fit=cover&height=288&quality=70&width=192",
+      "detail": {
+        "critic_count": 5,
+        "pos": 0,
+        "user_tbd": true,
+        "image": "https://www.metacritic.com/a/img/resize/bc5cd7f020f8f54c713e22eeb3425e4e65d4fb7c/catalog/provider/2/13/2-de61528f526603320f8952a906061d1c.jpg?auto=webp&fit=crop&height=675&width=1200",
+        "v": 3
+      },
+      "providers": {
+        "v": 3,
+        "match": true,
+        "summary": {},
+        "tmdb": "1418901",
+        "checked": "2026-12-18"
+      },
+      "trailer": {
+        "v": 3,
+        "key": "NyDJXrMhwSI",
+        "checked": "2026-12-18"
+      }
+    },
+    "https://www.metacritic.com/movie/avengers-doomsday/": {
+      "title": "Avengers: Doomsday",
+      "score": 38,
+      "media": "movie",
+      "release_date": "Dec 18, 2026",
+      "emitted_at": "2026-12-18T01:03:01.243758+00:00",
+      "feed_date": "2026-12-18T01:03:01.243758+00:00",
+      "image": "https://www.metacritic.com/a/img/resize/f78a71e5d4cc6eb427197e75387804ff909d9448/catalog/provider/7/2/7-1784563164.jpg?auto=webp&fit=cover&height=288&quality=70&width=192",
+      "detail": {
+        "critic_count": 54,
+        "pos": 19,
+        "user_tbd": true,
+        "image": "https://www.metacritic.com/a/img/resize/1c5ce33bf39fdb72f51ac51c8b85922dd09a28ed/catalog/provider/2/13/2-948e62ae8016b83898259dc15d55d885.jpg?auto=webp&fit=crop&height=675&width=1200",
+        "v": 3
+      },
+      "providers": {
+        "v": 3,
+        "match": true,
+        "summary": {
+          "cinema": true
+        },
+        "tmdb": "1003596",
+        "titles": [
+          "Avengers: Doomsday"
+        ],
+        "year": 2026,
+        "checked": "2026-12-18"
+      },
+      "trailer": {
+        "v": 3,
+        "key": "Wb8Tq_HD4E8",
+        "checked": "2026-12-18"
+      },
+      "kino": {
+        "v": 1,
+        "checked": "2026-12-18",
+        "shows": [
+          {
+            "datum": "2026-12-18",
+            "zeit": "13:30",
+            "kino": "Cinema Filmtheater",
+            "fassung": "OV",
+            "url": "https://webshop.cinema-muenchen.de/landingpage?center=30000000014BPIBFDE&language=DE&page=seatingplan&performance=9BA50000023BPIBFDE",
+            "art": "vorstellung"
+          },
+          {
+            "datum": "2026-12-18",
+            "zeit": "20:30",
+            "kino": "Cinema Filmtheater",
+            "fassung": "OV",
+            "url": "https://webshop.cinema-muenchen.de/landingpage?center=30000000014BPIBFDE&language=DE&page=seatingplan&performance=A3A50000023BPIBFDE",
+            "art": "vorstellung"
+          },
+          {
+            "datum": "2026-12-19",
+            "zeit": "09:45",
+            "kino": "Cinema Filmtheater",
+            "fassung": "OV",
+            "url": "https://webshop.cinema-muenchen.de/landingpage?center=30000000014BPIBFDE&language=DE&page=seatingplan&performance=74A50000023BPIBFDE",
+            "art": "vorstellung"
+          }
+        ]
+      }
+    },
+    "https://www.metacritic.com/movie/dune-part-three/": {
+      "title": "Dune: Part Three",
+      "score": 67,
+      "media": "movie",
+      "release_date": "Dec 18, 2026",
+      "emitted_at": "2026-12-18T01:03:01.243758+00:00",
+      "feed_date": "2026-12-18T01:03:01.243758+00:00",
+      "image": "https://www.metacritic.com/a/img/resize/7c64d33865175001d546a162f46f408244dc3d9d/catalog/provider/7/2/7-1783546099.jpg?auto=webp&fit=cover&height=288&quality=70&width=192",
+      "detail": {
+        "critic_count": 56,
+        "pos": 63,
+        "user_tbd": true,
+        "image": "https://www.metacritic.com/a/img/resize/c3561245c6d25ef32b25a21638701d4a0d5cd84c/catalog/provider/2/13/2-928d9c50a8c72ac04031b9152e2dc019.jpg?auto=webp&fit=crop&height=675&width=1200",
+        "v": 3
+      },
+      "providers": {
+        "v": 3,
+        "match": true,
+        "summary": {
+          "cinema": true
+        },
+        "tmdb": "1170608",
+        "titles": [
+          "Dune: Part Three"
+        ],
+        "year": 2026,
+        "checked": "2026-12-18"
+      },
+      "trailer": {
+        "v": 3,
+        "key": "uJqaGLmZpGo",
+        "checked": "2026-12-18"
+      },
+      "kino": {
+        "v": 1,
+        "checked": "2026-12-18",
+        "shows": [
+          {
+            "datum": "2026-12-18",
+            "zeit": "10:00",
+            "kino": "Cinema Filmtheater",
+            "fassung": "OV",
+            "url": "https://webshop.cinema-muenchen.de/landingpage?center=30000000014BPIBFDE&language=DE&page=seatingplan&performance=91B50000023BPIBFDE",
+            "art": "vorstellung"
+          },
+          {
+            "datum": "2026-12-18",
+            "zeit": "17:15",
+            "kino": "Cinema Filmtheater",
+            "fassung": "OV",
+            "url": "https://webshop.cinema-muenchen.de/landingpage?center=30000000014BPIBFDE&language=DE&page=seatingplan&performance=B6A50000023BPIBFDE",
+            "art": "vorstellung"
+          },
+          {
+            "datum": "2026-12-19",
+            "zeit": "13:25",
+            "kino": "Cinema Filmtheater",
+            "fassung": "OV",
+            "url": "https://webshop.cinema-muenchen.de/landingpage?center=30000000014BPIBFDE&language=DE&page=seatingplan&performance=ABA50000023BPIBFDE",
+            "art": "vorstellung"
+          }
+        ]
+      }
+    },
+    "https://www.metacritic.com/movie/la-gradiva/": {
+      "title": "La Gradiva",
+      "score": 94,
+      "media": "movie",
+      "release_date": "Dec 18, 2026",
+      "emitted_at": "2026-12-18T01:03:01.243758+00:00",
+      "feed_date": "2026-12-18T01:03:01.243758+00:00",
+      "image": "https://www.metacritic.com/a/img/resize/a25a52ff10a6d02108f2d7117cbfa94811543a15/catalog/provider/7/2/7-1790098788.jpg?auto=webp&fit=cover&height=288&quality=70&width=192",
+      "detail": {
+        "critic_count": 16,
+        "pos": 100,
+        "user_tbd": true,
+        "image": "https://www.metacritic.com/a/img/resize/f763bf3b626ff276c20559f00b97f1175dbda113/catalog/provider/5/2/5-tt36107185.jpg?auto=webp&fit=crop&height=675&width=1200",
+        "v": 3
+      },
+      "providers": {
+        "v": 3,
+        "match": true,
+        "summary": {},
+        "tmdb": "1154730",
+        "checked": "2026-12-18"
+      },
+      "trailer": {
+        "v": 3,
+        "key": "5yY6V9MbEoE",
+        "checked": "2026-12-18"
+      }
+    },
+    "https://www.metacritic.com/movie/the-day-she-returns/": {
+      "title": "The Day She Returns",
+      "score": 74,
+      "media": "movie",
+      "release_date": "Dec 18, 2026",
+      "emitted_at": "2026-12-18T01:03:01.243758+00:00",
+      "feed_date": "2026-12-18T01:03:01.243758+00:00",
+      "image": "https://www.metacritic.com/a/img/resize/306af559ec1724f9deecccfc5fed980eddaa2cad/catalog/provider/7/2/7-1797523244.jpg?auto=webp&fit=cover&height=288&quality=70&width=192",
+      "detail": {
+        "critic_count": 5,
+        "pos": 80,
+        "user_tbd": true,
+        "image": "https://www.metacritic.com/a/img/resize/1c622a6dde5ce54994162a76807b690beb13c9be/catalog/provider/5/2/5-tt39368030.jpg?auto=webp&fit=crop&height=675&width=1200",
+        "v": 3
+      },
+      "providers": {
+        "v": 3,
+        "match": false,
+        "checked": "2026-12-18"
+      },
+      "trailer": {
+        "v": 3,
+        "key": null,
+        "no_id": true
+      }
+    },
+    "https://www.metacritic.com/movie/clarissa/": {
+      "title": "Clarissa",
+      "score": 83,
+      "media": "movie",
+      "release_date": "Dec 18, 2026",
+      "emitted_at": "2026-12-18T01:03:01.243758+00:00",
+      "feed_date": "2026-12-18T01:03:01.243758+00:00",
+      "image": "https://www.metacritic.com/a/img/resize/9863277c3742328278a065912b8086e0bbce6bf4/catalog/provider/7/2/7-1797045362.jpg?auto=webp&fit=cover&height=288&quality=70&width=192",
+      "detail": {
+        "critic_count": 16,
+        "pos": 94,
+        "user_tbd": true,
+        "image": "https://www.metacritic.com/a/img/resize/c9131013864980e4c6d17d462d3376b40110f6bb/catalog/provider/7/2/7-1778642232.jpg?auto=webp&fit=crop&height=675&width=1200",
+        "v": 3
+      },
+      "providers": {
+        "v": 3,
+        "match": false,
+        "checked": "2026-12-18"
+      },
+      "trailer": {
+        "v": 3,
+        "key": null,
+        "no_id": true
+      }
+    },
+    "https://www.metacritic.com/tv/frisco-king/": {
+      "title": "Frisco King",
+      "score": 56,
+      "media": "tv",
+      "release_date": "Dec 18, 2026",
+      "emitted_at": "2026-12-18T01:03:01.243758+00:00",
+      "feed_date": "2026-12-18T01:03:01.243758+00:00",
+      "image": "https://www.metacritic.com/a/img/resize/560595c620fc0017f18499841bf472baafa9534b/catalog/provider/2/2/2-5c67ec1fd8d2317043023a83b812b22f.jpg?auto=webp&fit=cover&height=288&quality=70&width=192",
+      "detail": {
+        "critic_count": 9,
+        "pos": 22,
+        "user_tbd": true,
+        "image": "https://www.metacritic.com/a/img/resize/476db72a630dfaf4eb8bc04034d9b601ff866a64/catalog/provider/2/13/2-cebfb46ac639bbfb79afbd8dcea9a192.jpg?auto=webp&fit=crop&height=675&width=1200",
+        "v": 3
+      },
+      "providers": {
+        "v": 3,
+        "match": true,
+        "summary": {},
+        "tmdb": "296244",
+        "checked": "2026-12-18"
+      },
+      "trailer": {
+        "v": 3,
+        "key": "wAFHBHXUzWE",
+        "checked": "2026-12-18"
+      }
+    },
+    "https://www.metacritic.com/tv/quiztopia/": {
+      "title": "Quiztopia",
+      "score": 56,
+      "media": "tv",
+      "release_date": "Dec 17, 2026",
+      "emitted_at": "2026-12-18T01:03:01.243758+00:00",
+      "feed_date": "2026-12-18T01:03:01.243758+00:00",
+      "image": "https://www.metacritic.com/a/img/resize/e010ba14f0f5e26ee17a24ddf93ae3bd61fbaa7f/catalog/provider/2/2/2-d2e15712e511f653c85de185de65ca17.jpg?auto=webp&fit=cover&height=288&quality=70&width=192",
+      "detail": {
+        "critic_count": 4,
+        "user_tbd": true,
+        "image": "https://www.metacritic.com/a/img/resize/d82c029e537627013d040e9d4fc6f59607f18cf1/catalog/provider/2/2/2-2102cc54b6e7843a766823ea8ce5dddd.jpg?auto=webp&fit=crop&height=675&width=1200",
+        "v": 3
+      },
+      "providers": {
+        "v": 3,
+        "match": true,
+        "summary": {},
+        "tmdb": "283220",
+        "checked": "2026-12-18"
+      },
+      "trailer": {
+        "v": 3,
+        "key": null,
+        "checked": "2026-12-18"
+      }
     }
   },
   "seasons": {
@@ -19766,7 +20083,8 @@
     "https://www.metacritic.com/tv/maigret-2025/season-2/": {
       "first_seen": "2026-10-17",
       "ok": true,
-      "premiere": "Oct 18, 2026"
+      "premiere": "Oct 18, 2026",
+      "gave_up": true
     },
     "https://www.metacritic.com/tv/maxton-hall-the-world-between-us/season-3/": {
       "first_seen": "2026-10-17",
