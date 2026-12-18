@@ -5,8 +5,16 @@
 <link>https://www.metacritic.com/</link>
 <description>Metacritic movie &amp; TV releases with a Metascore (any), auto-generated. Trailer links: this product uses the TMDB API but is not endorsed or certified by TMDB.</description>
 <language>en</language>
-<lastBuildDate>Fri, 18 Dec 2026 01:03:01 +0000</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 20:10:41 +0000</lastBuildDate>
 <atom:link href="https://jov-cra.github.io/metacritic-rss/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>[100] Dirty Business (TV)</title>
+<link>https://www.metacritic.com/tv/dirty-business/</link>
+<guid isPermaLink="false">https://www.metacritic.com/tv/dirty-business/</guid>
+<pubDate>Fri, 18 Dec 2026 20:10:41 +0000</pubDate>
+<category>TV</category>
+<description>4 reviews · 100% positive</description>
+</item>
 <item>
 <title>[56] Quiztopia (kein DE-Angebot)</title>
 <link>https://www.metacritic.com/tv/quiztopia/</link>
@@ -3998,14 +4006,6 @@
 <pubDate>Fri, 31 Jul 2026 01:22:38 +0000</pubDate>
 <category>Movie</category>
 <description>&lt;img src="https://www.metacritic.com/a/img/resize/1107fe90937bced2c7a646da3fc067462f083346/catalog/provider/5/2/5-tt32332915.jpg?auto=webp&amp;fit=crop&amp;height=675&amp;width=1200" alt="" /&gt;&lt;br /&gt;29 reviews · 72% positive</description>
-</item>
-<item>
-<title>[65] The Bombing of Pan Am 103 (TV)</title>
-<link>https://www.metacritic.com/tv/the-bombing-of-pan-am-103/</link>
-<guid isPermaLink="false">https://www.metacritic.com/tv/the-bombing-of-pan-am-103/</guid>
-<pubDate>Thu, 30 Jul 2026 01:10:04 +0000</pubDate>
-<category>TV</category>
-<description>&lt;img src="https://www.metacritic.com/a/img/resize/5c1572247d1f68a8a34e8943c8798ea2094dd876/catalog/provider/2/13/2-ad29546a2d516bd92458a91872ac1771.jpg?auto=webp&amp;fit=crop&amp;height=675&amp;width=1200" alt="" /&gt;&lt;br /&gt;6 reviews · 50% positive</description>
 </item>
 </channel>
 </rss>

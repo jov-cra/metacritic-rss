@@ -20062,6 +20062,30 @@
         "key": null,
         "checked": "2026-12-18"
       }
+    },
+    "https://www.metacritic.com/tv/dirty-business/": {
+      "title": "Dirty Business",
+      "score": 100,
+      "media": "tv",
+      "release_date": "Feb 23, 2026",
+      "emitted_at": "2026-12-18T20:10:41.580946+00:00",
+      "feed_date": "2026-12-18T20:10:41.580946+00:00",
+      "detail": {
+        "critic_count": 4,
+        "pos": 100,
+        "user_tbd": true,
+        "v": 3
+      },
+      "providers": {
+        "v": 3,
+        "match": false,
+        "failed": true
+      },
+      "trailer": {
+        "v": 3,
+        "key": null,
+        "no_id": true
+      }
     }
   },
   "seasons": {
@@ -22116,6 +22140,15 @@
     },
     "https://www.metacritic.com/tv/the-lincoln-lawyer-2022/season-5/": {
       "first_seen": "2026-12-17"
+    },
+    "https://www.metacritic.com/tv/nova/season-53/": {
+      "first_seen": "2026-12-18"
+    },
+    "https://www.metacritic.com/tv/paradise-2025/season-3/": {
+      "first_seen": "2026-12-18"
+    },
+    "https://www.metacritic.com/tv/patience/season-3/": {
+      "first_seen": "2026-12-18"
     }
   }
 }
