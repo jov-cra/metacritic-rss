@@ -21502,10 +21502,12 @@
       "first_seen": "2026-11-04"
     },
     "https://www.metacritic.com/tv/mystery-road-origin/season-2/": {
-      "first_seen": "2026-11-04"
+      "first_seen": "2026-11-04",
+      "ok": true
     },
     "https://www.metacritic.com/tv/naked-afraid/season-19/": {
-      "first_seen": "2026-11-04"
+      "first_seen": "2026-11-04",
+      "ok": true
     },
     "https://www.metacritic.com/tv/next-level-chef/season-5/": {
       "first_seen": "2026-11-04",
@@ -21865,7 +21867,8 @@
       "ok": true
     },
     "https://www.metacritic.com/tv/ncis-origins/season-3/": {
-      "first_seen": "2026-11-07"
+      "first_seen": "2026-11-07",
+      "ok": true
     },
     "https://www.metacritic.com/tv/chicago-med/season-12/": {
       "first_seen": "2026-11-08",
@@ -21925,7 +21928,8 @@
       "ok": true
     },
     "https://www.metacritic.com/tv/ncis-sydney/season-4/": {
-      "first_seen": "2026-11-16"
+      "first_seen": "2026-11-16",
+      "ok": true
     },
     "https://www.metacritic.com/tv/the-mighty-nein/season-2/": {
       "first_seen": "2026-11-16",
@@ -22122,7 +22126,8 @@
       "ok": true
     },
     "https://www.metacritic.com/tv/my-next-guest-needs-no-introduction-with-david-letterman/season-7/": {
-      "first_seen": "2026-12-15"
+      "first_seen": "2026-12-15",
+      "ok": true
     },
     "https://www.metacritic.com/tv/the-morning-show/season-5/": {
       "first_seen": "2026-12-15"
@@ -22147,7 +22152,8 @@
       "first_seen": "2026-12-17"
     },
     "https://www.metacritic.com/tv/nova/season-53/": {
-      "first_seen": "2026-12-18"
+      "first_seen": "2026-12-18",
+      "ok": true
     },
     "https://www.metacritic.com/tv/paradise-2025/season-3/": {
       "first_seen": "2026-12-18"
