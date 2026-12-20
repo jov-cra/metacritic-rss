@@ -20167,7 +20167,8 @@
     },
     "https://www.metacritic.com/tv/berlin-er/season-2/": {
       "first_seen": "2026-10-20",
-      "ok": true
+      "ok": true,
+      "gave_up": true
     },
     "https://www.metacritic.com/tv/mayor-of-kingstown/season-5/": {
       "first_seen": "2026-10-20",
