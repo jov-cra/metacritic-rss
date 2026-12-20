@@ -21984,7 +21984,8 @@
       "first_seen": "2026-11-25"
     },
     "https://www.metacritic.com/tv/sweetpea/season-2/": {
-      "first_seen": "2026-11-26"
+      "first_seen": "2026-11-26",
+      "ok": true
     },
     "https://www.metacritic.com/tv/spongebob-squarepants/season-18/": {
       "first_seen": "2026-11-27"
@@ -22165,6 +22166,12 @@
     },
     "https://www.metacritic.com/tv/centaurworld/season-3/": {
       "first_seen": "2026-12-19"
+    },
+    "https://www.metacritic.com/tv/bargain-hunt/season-76/": {
+      "first_seen": "2026-12-20"
+    },
+    "https://www.metacritic.com/tv/the-good-ship-murder/season-4/": {
+      "first_seen": "2026-12-20"
     }
   }
 }
