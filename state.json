@@ -21774,7 +21774,8 @@
       "ok": true
     },
     "https://www.metacritic.com/tv/shetland/season-10/": {
-      "first_seen": "2026-11-04"
+      "first_seen": "2026-11-04",
+      "ok": true
     },
     "https://www.metacritic.com/tv/shoresy/season-5/": {
       "first_seen": "2026-11-04"
@@ -22259,7 +22260,8 @@
       "ok": true
     },
     "https://www.metacritic.com/tv/sesame-street/season-55/": {
-      "first_seen": "2026-12-02"
+      "first_seen": "2026-12-02",
+      "ok": true
     },
     "https://www.metacritic.com/tv/sullivans-crossing/season-4/": {
       "first_seen": "2026-12-02",
@@ -22298,10 +22300,12 @@
       "ok": true
     },
     "https://www.metacritic.com/tv/selling-sunset/season-10/": {
-      "first_seen": "2026-12-04"
+      "first_seen": "2026-12-04",
+      "ok": true
     },
     "https://www.metacritic.com/tv/rupauls-drag-race/season-19/": {
-      "first_seen": "2026-12-04"
+      "first_seen": "2026-12-04",
+      "ok": true
     },
     "https://www.metacritic.com/tv/art-detectives/season-2/": {
       "first_seen": "2026-12-07",
