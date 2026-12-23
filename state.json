@@ -20086,6 +20086,47 @@
         "key": null,
         "no_id": true
       }
+    },
+    "https://www.metacritic.com/movie/the-angry-birds-movie-3/": {
+      "title": "The Angry Birds Movie 3",
+      "score": 43,
+      "media": "movie",
+      "release_date": "Dec 23, 2026",
+      "emitted_at": "2026-12-23T01:49:40.799858+00:00",
+      "feed_date": "2026-12-23T01:49:40.799858+00:00",
+      "image": "https://www.metacritic.com/a/img/resize/9abbe3ca0b1b68aa6a0a130fdd2e73d57e133e63/catalog/provider/5/2/5-tt32557122.jpg?auto=webp&fit=cover&height=288&quality=70&width=192",
+      "detail": {
+        "critic_count": 9,
+        "user_tbd": true,
+        "image": "https://www.metacritic.com/a/img/resize/5ccc84d79993dda33fa6da8dd9dbe4162e765107/catalog/provider/2/13/2-e8261d2532faafe0d040b550ca362bf5.jpg?auto=webp&fit=crop&height=675&width=1200",
+        "v": 3
+      },
+      "providers": {
+        "v": 3,
+        "match": true,
+        "summary": {
+          "cinema": true
+        },
+        "tmdb": "1300926",
+        "titles": [
+          "The Angry Birds Movie 3"
+        ],
+        "year": 2026,
+        "checked": "2026-12-23"
+      },
+      "trailer": {
+        "v": 3,
+        "key": "FjYzudbOzlY",
+        "checked": "2026-12-23"
+      },
+      "kino": {
+        "v": 1,
+        "checked": "2026-12-23",
+        "shows": [],
+        "partial": [
+          "indiekino"
+        ]
+      }
     }
   },
   "seasons": {
@@ -21286,11 +21327,13 @@
     "https://www.metacritic.com/tv/happys-place/season-3/": {
       "first_seen": "2026-10-23",
       "ok": true,
-      "premiere": "Oct 23, 2026"
+      "premiere": "Oct 23, 2026",
+      "gave_up": true
     },
     "https://www.metacritic.com/tv/the-assassin-2025/season-2/": {
       "first_seen": "2026-10-23",
-      "ok": true
+      "ok": true,
+      "gave_up": true
     },
     "https://www.metacritic.com/tv/scrubs-2026/season-2/": {
       "first_seen": "2026-10-24",
@@ -22319,7 +22362,8 @@
       "first_seen": "2026-12-15"
     },
     "https://www.metacritic.com/tv/ballard/season-2/": {
-      "first_seen": "2026-12-15"
+      "first_seen": "2026-12-15",
+      "ok": true
     },
     "https://www.metacritic.com/tv/hell-motel/season-2/": {
       "first_seen": "2026-12-15"
@@ -22374,7 +22418,8 @@
       "first_seen": "2026-12-19"
     },
     "https://www.metacritic.com/tv/bargain-hunt/season-76/": {
-      "first_seen": "2026-12-20"
+      "first_seen": "2026-12-20",
+      "ok": true
     },
     "https://www.metacritic.com/tv/the-good-ship-murder/season-4/": {
       "first_seen": "2026-12-20"
@@ -22393,6 +22438,9 @@
     },
     "https://www.metacritic.com/tv/family-guy/season-25/": {
       "first_seen": "2026-12-22"
+    },
+    "https://www.metacritic.com/tv/live-at-the-apollo/season-21/": {
+      "first_seen": "2026-12-23"
     }
   }
 }

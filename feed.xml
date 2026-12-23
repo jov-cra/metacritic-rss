@@ -5,8 +5,16 @@
 <link>https://www.metacritic.com/</link>
 <description>Metacritic movie &amp; TV releases with a Metascore (any), auto-generated. Trailer links: this product uses the TMDB API but is not endorsed or certified by TMDB.</description>
 <language>en</language>
-<lastBuildDate>Fri, 18 Dec 2026 20:10:41 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 01:49:40 +0000</lastBuildDate>
 <atom:link href="https://jov-cra.github.io/metacritic-rss/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>[43] The Angry Birds Movie 3 (im Kino)</title>
+<link>https://www.metacritic.com/movie/the-angry-birds-movie-3/</link>
+<guid isPermaLink="false">https://www.metacritic.com/movie/the-angry-birds-movie-3/</guid>
+<pubDate>Wed, 23 Dec 2026 01:49:40 +0000</pubDate>
+<category>Movie</category>
+<description>&lt;img src="https://www.metacritic.com/a/img/resize/5ccc84d79993dda33fa6da8dd9dbe4162e765107/catalog/provider/2/13/2-e8261d2532faafe0d040b550ca362bf5.jpg?auto=webp&amp;fit=crop&amp;height=675&amp;width=1200" alt="" /&gt;&lt;br /&gt;9 reviews&lt;br /&gt;Streaming DE (JustWatch, 23.12.2026): im Kino&lt;br /&gt;&lt;a href="https://www.youtube.com/watch?v=FjYzudbOzlY"&gt;▶ Trailer (YouTube)&lt;/a&gt;</description>
+</item>
 <item>
 <title>[100] Dirty Business (TV)</title>
 <link>https://www.metacritic.com/tv/dirty-business/</link>
@@ -3998,14 +4006,6 @@
 <pubDate>Fri, 31 Jul 2026 01:22:38 +0000</pubDate>
 <category>Movie</category>
 <description>&lt;img src="https://www.metacritic.com/a/img/resize/5fca83a55b5042d4b65a477bfb5775c0fe15fc65/catalog/provider/7/2/7-1784911260.jpg?auto=webp&amp;fit=crop&amp;height=675&amp;width=1200" alt="" /&gt;&lt;br /&gt;5 reviews · 60% positive</description>
-</item>
-<item>
-<title>[68] I Want Your Sex (Movie)</title>
-<link>https://www.metacritic.com/movie/i-want-your-sex/</link>
-<guid isPermaLink="false">https://www.metacritic.com/movie/i-want-your-sex/</guid>
-<pubDate>Fri, 31 Jul 2026 01:22:38 +0000</pubDate>
-<category>Movie</category>
-<description>&lt;img src="https://www.metacritic.com/a/img/resize/1107fe90937bced2c7a646da3fc067462f083346/catalog/provider/5/2/5-tt32332915.jpg?auto=webp&amp;fit=crop&amp;height=675&amp;width=1200" alt="" /&gt;&lt;br /&gt;29 reviews · 72% positive</description>
 </item>
 </channel>
 </rss>
