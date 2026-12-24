@@ -21338,12 +21338,14 @@
     "https://www.metacritic.com/tv/scrubs-2026/season-2/": {
       "first_seen": "2026-10-24",
       "ok": true,
-      "premiere": "Sep 30, 2026"
+      "premiere": "Sep 30, 2026",
+      "gave_up": true
     },
     "https://www.metacritic.com/tv/the-jennifer-hudson-show/season-5/": {
       "first_seen": "2026-10-24",
       "ok": true,
-      "premiere": "Sep 14, 2026"
+      "premiere": "Sep 14, 2026",
+      "gave_up": true
     },
     "https://www.metacritic.com/tv/st-denis-medical/season-3/": {
       "first_seen": "2026-10-27",
@@ -22224,7 +22226,8 @@
       "ok": true
     },
     "https://www.metacritic.com/tv/the-pitt/season-3/": {
-      "first_seen": "2026-11-25"
+      "first_seen": "2026-11-25",
+      "ok": true
     },
     "https://www.metacritic.com/tv/sweetpea/season-2/": {
       "first_seen": "2026-11-26",
@@ -22323,7 +22326,8 @@
       "ok": true
     },
     "https://www.metacritic.com/tv/the-rookie/season-8/": {
-      "first_seen": "2026-12-02"
+      "first_seen": "2026-12-02",
+      "ok": true
     },
     "https://www.metacritic.com/tv/the-steve-wilkos-show/season-19/": {
       "first_seen": "2026-12-02",
@@ -22384,7 +22388,8 @@
       "ok": true
     },
     "https://www.metacritic.com/tv/the-morning-show/season-5/": {
-      "first_seen": "2026-12-15"
+      "first_seen": "2026-12-15",
+      "ok": true
     },
     "https://www.metacritic.com/tv/the-walking-dead-daryl-dixon/season-3/": {
       "first_seen": "2026-12-15"
