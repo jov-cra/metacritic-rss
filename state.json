@@ -20127,6 +20127,38 @@
           "indiekino"
         ]
       }
+    },
+    "https://www.metacritic.com/tv/emily-in-paris/season-6/": {
+      "title": "Emily in Paris: Season 6",
+      "score": 57,
+      "media": "tv",
+      "release_date": "Dec 24, 2026",
+      "emitted_at": "2026-12-24T22:15:18.902919+00:00",
+      "feed_date": "2026-12-24T22:15:18.902919+00:00",
+      "image": "https://www.metacritic.com/a/img/resize/c6bda369b8259ee2cdd0cae165673fb899537fb0/catalog/provider/2/2/2-ce04c2c385e88e86c5003c2cdb4b110e.jpg?auto=webp&fit=cover&height=288&quality=70&width=192",
+      "detail": {
+        "critic_count": 8,
+        "pos": 38,
+        "user_tbd": true,
+        "image": "https://www.metacritic.com/a/img/resize/9e7fdf237a65396e4299928fedb2d318d73620c5/catalog/provider/2/2/2-44112949cf08b744e20f05d2ca34df99.jpg?auto=webp&fit=crop&height=675&width=1200",
+        "v": 3
+      },
+      "providers": {
+        "v": 3,
+        "match": true,
+        "summary": {
+          "flat": [
+            "Netflix"
+          ]
+        },
+        "tmdb": "82596",
+        "checked": "2026-12-24"
+      },
+      "trailer": {
+        "v": 3,
+        "key": "1pYYKv9bjLs",
+        "checked": "2026-12-24"
+      }
     }
   },
   "seasons": {
@@ -20139,11 +20171,6 @@
       "first_seen": "2026-10-17",
       "ok": true,
       "gave_up": true
-    },
-    "https://www.metacritic.com/tv/emily-in-paris/season-6/": {
-      "first_seen": "2026-10-17",
-      "ok": true,
-      "premiere": "Dec 24, 2026"
     },
     "https://www.metacritic.com/tv/maigret-2025/season-2/": {
       "first_seen": "2026-10-17",
@@ -22461,7 +22488,8 @@
       "first_seen": "2026-12-23"
     },
     "https://www.metacritic.com/tv/the-legend-of-vox-machina/season-5/": {
-      "first_seen": "2026-12-23"
+      "first_seen": "2026-12-23",
+      "ok": true
     }
   }
 }

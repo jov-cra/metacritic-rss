@@ -5,8 +5,16 @@
 <link>https://www.metacritic.com/</link>
 <description>Metacritic movie &amp; TV releases with a Metascore (any), auto-generated. Trailer links: this product uses the TMDB API but is not endorsed or certified by TMDB.</description>
 <language>en</language>
-<lastBuildDate>Wed, 23 Dec 2026 01:49:40 +0000</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 22:15:18 +0000</lastBuildDate>
 <atom:link href="https://jov-cra.github.io/metacritic-rss/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>[57] Emily in Paris: Season 6 (Netflix · Abo)</title>
+<link>https://www.metacritic.com/tv/emily-in-paris/season-6/</link>
+<guid isPermaLink="false">https://www.metacritic.com/tv/emily-in-paris/season-6/</guid>
+<pubDate>Thu, 24 Dec 2026 22:15:18 +0000</pubDate>
+<category>TV</category>
+<description>&lt;img src="https://www.metacritic.com/a/img/resize/9e7fdf237a65396e4299928fedb2d318d73620c5/catalog/provider/2/2/2-44112949cf08b744e20f05d2ca34df99.jpg?auto=webp&amp;fit=crop&amp;height=675&amp;width=1200" alt="" /&gt;&lt;br /&gt;8 reviews · 38% positive&lt;br /&gt;Streaming DE (JustWatch, 24.12.2026): im Abo bei Netflix&lt;br /&gt;&lt;a href="https://www.youtube.com/watch?v=1pYYKv9bjLs"&gt;▶ Trailer (YouTube)&lt;/a&gt;</description>
+</item>
 <item>
 <title>[43] The Angry Birds Movie 3 (im Kino)</title>
 <link>https://www.metacritic.com/movie/the-angry-birds-movie-3/</link>
@@ -3998,14 +4006,6 @@
 <pubDate>Fri, 31 Jul 2026 01:22:38 +0000</pubDate>
 <category>Movie</category>
 <description>&lt;img src="https://www.metacritic.com/a/img/resize/a3ab0b0db785cfd44751f1092a16159c2b651481/catalog/provider/7/2/7-1785194344.jpg?auto=webp&amp;fit=crop&amp;height=675&amp;width=1200" alt="" /&gt;&lt;br /&gt;51 reviews · 71% positive</description>
-</item>
-<item>
-<title>[66] Mustache (Movie)</title>
-<link>https://www.metacritic.com/movie/mustache/</link>
-<guid isPermaLink="false">https://www.metacritic.com/movie/mustache/</guid>
-<pubDate>Fri, 31 Jul 2026 01:22:38 +0000</pubDate>
-<category>Movie</category>
-<description>&lt;img src="https://www.metacritic.com/a/img/resize/5fca83a55b5042d4b65a477bfb5775c0fe15fc65/catalog/provider/7/2/7-1784911260.jpg?auto=webp&amp;fit=crop&amp;height=675&amp;width=1200" alt="" /&gt;&lt;br /&gt;5 reviews · 60% positive</description>
 </item>
 </channel>
 </rss>
