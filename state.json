@@ -20159,6 +20159,174 @@
         "key": "1pYYKv9bjLs",
         "checked": "2026-12-24"
       }
+    },
+    "https://www.metacritic.com/movie/coward/": {
+      "title": "Coward",
+      "score": 71,
+      "media": "movie",
+      "release_date": "Dec 25, 2026",
+      "emitted_at": "2026-12-25T03:33:04.553696+00:00",
+      "feed_date": "2026-12-25T03:33:04.553696+00:00",
+      "image": "https://www.metacritic.com/a/img/resize/71afcaf870e0a493f8c921c4ea427a825d129451/catalog/provider/7/2/7-1792594121.jpg?auto=webp&fit=cover&height=288&quality=70&width=192",
+      "detail": {
+        "critic_count": 17,
+        "pos": 65,
+        "user_tbd": true,
+        "image": "https://www.metacritic.com/a/img/resize/0844d89e2b1a9a838c3f7f555a0efc99e82d35ed/catalog/provider/5/2/5-tt39328391.jpg?auto=webp&fit=crop&height=675&width=1200",
+        "v": 3
+      },
+      "providers": {
+        "v": 3,
+        "match": true,
+        "summary": {},
+        "tmdb": "1437981",
+        "checked": "2026-12-25"
+      },
+      "trailer": {
+        "v": 3,
+        "key": "J8SRHXrQSb8",
+        "checked": "2026-12-25"
+      }
+    },
+    "https://www.metacritic.com/movie/mr-irrelevant/": {
+      "title": "Mr. Irrelevant",
+      "score": 62,
+      "media": "movie",
+      "release_date": "Dec 25, 2026",
+      "emitted_at": "2026-12-25T03:33:04.553696+00:00",
+      "feed_date": "2026-12-25T03:33:04.553696+00:00",
+      "image": "https://www.metacritic.com/a/img/resize/ac020024078c666ca17b3dc96ea18db8348ba613/catalog/provider/7/2/7-1789324650.jpg?auto=webp&fit=cover&height=288&quality=70&width=192",
+      "detail": {
+        "critic_count": 17,
+        "pos": 59,
+        "user_tbd": true,
+        "image": "https://www.metacritic.com/a/img/resize/42f51729194189f44bd28852a3028eae6eb2436f/catalog/provider/7/2/7-1789324637.jpg?auto=webp&fit=crop&height=675&width=1200",
+        "v": 3
+      },
+      "providers": {
+        "v": 3,
+        "match": true,
+        "summary": {},
+        "tmdb": "1372443",
+        "checked": "2026-12-25"
+      },
+      "trailer": {
+        "v": 3,
+        "key": "JekP9UleNaQ",
+        "checked": "2026-12-25"
+      }
+    },
+    "https://www.metacritic.com/movie/werwulf/": {
+      "title": "Werwulf",
+      "score": 66,
+      "media": "movie",
+      "release_date": "Dec 25, 2026",
+      "emitted_at": "2026-12-25T03:33:04.553696+00:00",
+      "feed_date": "2026-12-25T03:33:04.553696+00:00",
+      "image": "https://www.metacritic.com/a/img/resize/10857d03e6cb3d44d629d2775bbc1c3b30af6328/catalog/provider/7/2/7-1785337394.jpg?auto=webp&fit=cover&height=288&quality=70&width=192",
+      "detail": {
+        "critic_count": 44,
+        "pos": 68,
+        "user_tbd": true,
+        "image": "https://www.metacritic.com/a/img/resize/67db89f207c1f668461c7b312c7b8113691740ce/catalog/provider/7/2/7-1797968707.jpg?auto=webp&fit=crop&height=675&width=1200",
+        "v": 3
+      },
+      "providers": {
+        "v": 3,
+        "match": true,
+        "summary": {
+          "cinema": true
+        },
+        "tmdb": "1421903",
+        "titles": [
+          "Werwulf"
+        ],
+        "year": 2026,
+        "checked": "2026-12-25"
+      },
+      "trailer": {
+        "v": 3,
+        "key": "CL1EFACsWag",
+        "checked": "2026-12-25"
+      },
+      "kino": {
+        "v": 1,
+        "checked": "2026-12-25",
+        "shows": [],
+        "partial": [
+          "indiekino"
+        ]
+      }
+    },
+    "https://www.metacritic.com/movie/artificial/": {
+      "title": "Artificial",
+      "score": 75,
+      "media": "movie",
+      "release_date": "Dec 25, 2026",
+      "emitted_at": "2026-12-25T03:33:04.553696+00:00",
+      "feed_date": "2026-12-25T03:33:04.553696+00:00",
+      "image": "https://www.metacritic.com/a/img/resize/2519df5ebe63c071104d849c6a52f41c21767ace/catalog/provider/7/2/7-1797909056.jpg?auto=webp&fit=cover&height=288&quality=70&width=192",
+      "detail": {
+        "critic_count": 33,
+        "pos": 82,
+        "user_tbd": true,
+        "image": "https://www.metacritic.com/a/img/resize/8b42bad7353954e05586348065ce7507d70c9749/catalog/provider/7/2/7-1788882955.jpg?auto=webp&fit=crop&height=675&width=1200",
+        "v": 3
+      },
+      "providers": {
+        "v": 3,
+        "match": true,
+        "summary": {},
+        "tmdb": "1492198",
+        "checked": "2026-12-25"
+      },
+      "trailer": {
+        "v": 3,
+        "key": "kHU6xA3l_Fw",
+        "checked": "2026-12-25"
+      }
+    },
+    "https://www.metacritic.com/movie/jumanji-open-world/": {
+      "title": "Jumanji: Open World",
+      "score": 43,
+      "media": "movie",
+      "release_date": "Dec 25, 2026",
+      "emitted_at": "2026-12-25T03:33:04.553696+00:00",
+      "feed_date": "2026-12-25T03:33:04.553696+00:00",
+      "image": "https://www.metacritic.com/a/img/resize/15af62b6b97e29a64a26809238534f018112ad7d/catalog/provider/7/2/7-1797862001.jpg?auto=webp&fit=cover&height=288&quality=70&width=192",
+      "detail": {
+        "critic_count": 24,
+        "pos": 13,
+        "user_tbd": true,
+        "image": "https://www.metacritic.com/a/img/resize/dce4b275ee47da04ca379f61710b23ff40a36372/catalog/provider/2/2/2-724cf3d12e4edb7d73e513ea5161a963.jpg?auto=webp&fit=crop&height=675&width=1200",
+        "v": 3
+      },
+      "providers": {
+        "v": 3,
+        "match": true,
+        "summary": {
+          "cinema": true
+        },
+        "tmdb": "1260649",
+        "titles": [
+          "Jumanji: Open World"
+        ],
+        "year": 2026,
+        "checked": "2026-12-25"
+      },
+      "trailer": {
+        "v": 3,
+        "key": "SLiWA0DIMQw",
+        "checked": "2026-12-25"
+      },
+      "kino": {
+        "v": 1,
+        "checked": "2026-12-25",
+        "shows": [],
+        "partial": [
+          "indiekino"
+        ]
+      }
     }
   },
   "seasons": {
@@ -22404,7 +22572,8 @@
       "ok": true
     },
     "https://www.metacritic.com/tv/hell-motel/season-2/": {
-      "first_seen": "2026-12-15"
+      "first_seen": "2026-12-15",
+      "ok": true
     },
     "https://www.metacritic.com/tv/i-love-la/season-2/": {
       "first_seen": "2026-12-15"
@@ -22490,6 +22659,9 @@
     "https://www.metacritic.com/tv/the-legend-of-vox-machina/season-5/": {
       "first_seen": "2026-12-23",
       "ok": true
+    },
+    "https://www.metacritic.com/tv/doctor-who-2024/season-3/": {
+      "first_seen": "2026-12-25"
     }
   }
 }
