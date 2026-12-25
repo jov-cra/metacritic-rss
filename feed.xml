@@ -5,8 +5,16 @@
 <link>https://www.metacritic.com/</link>
 <description>Metacritic movie &amp; TV releases with a Metascore (any), auto-generated. Trailer links: this product uses the TMDB API but is not endorsed or certified by TMDB.</description>
 <language>en</language>
-<lastBuildDate>Fri, 25 Dec 2026 03:33:04 +0000</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 17:58:54 +0000</lastBuildDate>
 <atom:link href="https://jov-cra.github.io/metacritic-rss/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>[71] Harry Potter (TV)</title>
+<link>https://www.metacritic.com/tv/harry-potter/</link>
+<guid isPermaLink="false">https://www.metacritic.com/tv/harry-potter/</guid>
+<pubDate>Fri, 25 Dec 2026 17:58:54 +0000</pubDate>
+<category>TV</category>
+<description>&lt;img src="https://www.metacritic.com/a/img/resize/582d5f6963dc24d4b803d215cfce6da938edbae2/catalog/provider/2/13/2-f333056c4e82c7c3d64e1a64d94b5def.jpg?auto=webp&amp;fit=crop&amp;height=675&amp;width=1200" alt="" /&gt;&lt;br /&gt;Critics 71 · 14 reviews · 71% positive · Users 7.2 (458 ratings)</description>
+</item>
 <item>
 <title>[66] Werwulf (im Kino)</title>
 <link>https://www.metacritic.com/movie/werwulf/</link>
@@ -3998,14 +4006,6 @@
 <pubDate>Mon, 03 Aug 2026 19:13:20 +0000</pubDate>
 <category>Movie</category>
 <description>&lt;img src="https://www.metacritic.com/a/img/resize/0592dfb4361d73cb6e6b80b00df89cd43ccc5543/catalog/provider/7/2/7-1771885468.jpg?auto=webp&amp;fit=crop&amp;height=675&amp;width=1200" alt="" /&gt;&lt;br /&gt;4 reviews · 75% positive</description>
-</item>
-<item>
-<title>[86] Wild Inside (Movie)</title>
-<link>https://www.metacritic.com/movie/wild-inside/</link>
-<guid isPermaLink="false">https://www.metacritic.com/movie/wild-inside/</guid>
-<pubDate>Sat, 01 Aug 2026 18:46:50 +0000</pubDate>
-<category>Movie</category>
-<description>&lt;img src="https://www.metacritic.com/a/img/resize/8d3bdb2bbaa2dac4fb932ee528b48f22cf12170f/catalog/provider/5/2/5-tt36000564.jpg?auto=webp&amp;fit=crop&amp;height=675&amp;width=1200" alt="" /&gt;&lt;br /&gt;4 reviews · 100% positive</description>
 </item>
 </channel>
 </rss>

@@ -20327,6 +20327,33 @@
           "indiekino"
         ]
       }
+    },
+    "https://www.metacritic.com/tv/harry-potter/": {
+      "title": "Harry Potter",
+      "score": 71,
+      "media": "tv",
+      "release_date": "Dec 25, 2026",
+      "emitted_at": "2026-12-25T17:58:54.228818+00:00",
+      "feed_date": "2026-12-25T17:58:54.228818+00:00",
+      "image": "https://www.metacritic.com/a/img/resize/03cee2a3629c3223d1eb61dccac0beed48069262/catalog/provider/2/2/2-79773ff6e6a5c6257434ab7a28cd685d.jpg?auto=webp&fit=cover&height=288&quality=70&width=192",
+      "detail": {
+        "critic_count": 14,
+        "pos": 71,
+        "user_count": 458,
+        "user_score": 7.2,
+        "image": "https://www.metacritic.com/a/img/resize/582d5f6963dc24d4b803d215cfce6da938edbae2/catalog/provider/2/13/2-f333056c4e82c7c3d64e1a64d94b5def.jpg?auto=webp&fit=crop&height=675&width=1200",
+        "v": 3
+      },
+      "providers": {
+        "v": 3,
+        "match": false,
+        "failed": true
+      },
+      "trailer": {
+        "v": 3,
+        "key": null,
+        "no_id": true
+      }
     }
   },
   "seasons": {
@@ -22617,7 +22644,8 @@
       "ok": true
     },
     "https://www.metacritic.com/tv/paradise-2025/season-3/": {
-      "first_seen": "2026-12-18"
+      "first_seen": "2026-12-18",
+      "ok": true
     },
     "https://www.metacritic.com/tv/patience/season-3/": {
       "first_seen": "2026-12-18"
