@@ -21138,7 +21138,8 @@
     },
     "https://www.metacritic.com/tv/signora-volpe/season-3/": {
       "first_seen": "2026-10-21",
-      "ok": true
+      "ok": true,
+      "gave_up": true
     },
     "https://www.metacritic.com/tv/sister-wives/season-21/": {
       "first_seen": "2026-10-21",
@@ -22669,7 +22670,8 @@
       "first_seen": "2026-12-21"
     },
     "https://www.metacritic.com/tv/house-hunters-international/season-217/": {
-      "first_seen": "2026-12-22"
+      "first_seen": "2026-12-22",
+      "ok": true
     },
     "https://www.metacritic.com/tv/american-dad!/season-21/": {
       "first_seen": "2026-12-22",
@@ -22694,6 +22696,12 @@
     },
     "https://www.metacritic.com/tv/doctor-who-2024/season-3/": {
       "first_seen": "2026-12-25"
+    },
+    "https://www.metacritic.com/tv/bridgerton/season-5/": {
+      "first_seen": "2026-12-26"
+    },
+    "https://www.metacritic.com/tv/who-wants-to-be-a-millionaire-uk/season-42/": {
+      "first_seen": "2026-12-26"
     }
   }
 }
