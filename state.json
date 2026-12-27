@@ -22570,7 +22570,8 @@
       "first_seen": "2026-12-02"
     },
     "https://www.metacritic.com/tv/tyler-perrys-sistas/season-9/": {
-      "first_seen": "2026-12-02"
+      "first_seen": "2026-12-02",
+      "ok": true
     },
     "https://www.metacritic.com/tv/dance-moms-a-new-era/season-3/": {
       "first_seen": "2026-12-03"
@@ -22704,7 +22705,8 @@
       "first_seen": "2026-12-26"
     },
     "https://www.metacritic.com/tv/who-wants-to-be-a-millionaire-uk/season-42/": {
-      "first_seen": "2026-12-26"
+      "first_seen": "2026-12-26",
+      "ok": true
     }
   }
 }
