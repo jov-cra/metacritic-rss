@@ -21579,12 +21579,14 @@
     "https://www.metacritic.com/tv/ncis/season-24/": {
       "first_seen": "2026-10-28",
       "ok": true,
-      "premiere": "Oct 6, 2026"
+      "premiere": "Oct 6, 2026",
+      "gave_up": true
     },
     "https://www.metacritic.com/tv/das-boot-2019/season-3/": {
       "first_seen": "2026-10-28",
       "ok": true,
-      "premiere": "Apr 9, 2022"
+      "premiere": "Apr 9, 2022",
+      "gave_up": true
     },
     "https://www.metacritic.com/tv/ghosts-2021/season-6/": {
       "first_seen": "2026-10-29",
@@ -22707,6 +22709,9 @@
     "https://www.metacritic.com/tv/who-wants-to-be-a-millionaire-uk/season-42/": {
       "first_seen": "2026-12-26",
       "ok": true
+    },
+    "https://www.metacritic.com/tv/one-night-in-idaho-the-college-murders/season-2/": {
+      "first_seen": "2026-12-28"
     }
   }
 }
