@@ -21590,17 +21590,20 @@
     },
     "https://www.metacritic.com/tv/ghosts-2021/season-6/": {
       "first_seen": "2026-10-29",
-      "ok": true
+      "ok": true,
+      "gave_up": true
     },
     "https://www.metacritic.com/tv/reasonable-doubt-2022/season-4/": {
       "first_seen": "2026-10-29",
       "ok": true,
-      "premiere": "Oct 6, 2026"
+      "premiere": "Oct 6, 2026",
+      "gave_up": true
     },
     "https://www.metacritic.com/tv/thomas-the-tank-engine-friends/season-29/": {
       "first_seen": "2026-10-29",
       "ok": true,
-      "premiere": "Sep 30, 2026"
+      "premiere": "Sep 30, 2026",
+      "gave_up": true
     },
     "https://www.metacritic.com/tv/canadas-drag-race/season-7/": {
       "first_seen": "2026-10-30",
