@@ -5,8 +5,16 @@
 <link>https://www.metacritic.com/</link>
 <description>Metacritic movie &amp; TV releases with a Metascore (any), auto-generated. Trailer links: this product uses the TMDB API but is not endorsed or certified by TMDB.</description>
 <language>en</language>
-<lastBuildDate>Fri, 25 Dec 2026 17:58:54 +0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 02:20:07 +0000</lastBuildDate>
 <atom:link href="https://jov-cra.github.io/metacritic-rss/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>[77] Look Back (Movie)</title>
+<link>https://www.metacritic.com/movie/look-back-2026/</link>
+<guid isPermaLink="false">https://www.metacritic.com/movie/look-back-2026/</guid>
+<pubDate>Wed, 30 Dec 2026 02:20:07 +0000</pubDate>
+<category>Movie</category>
+<description>&lt;img src="https://www.metacritic.com/a/img/resize/d2850a39cfcdc6516b72036973f60cbca4968384/catalog/provider/7/2/7-1781043903.jpg?auto=webp&amp;fit=crop&amp;height=675&amp;width=1200" alt="" /&gt;&lt;br /&gt;15 reviews · 73% positive</description>
+</item>
 <item>
 <title>[71] Harry Potter (TV)</title>
 <link>https://www.metacritic.com/tv/harry-potter/</link>
@@ -3998,14 +4006,6 @@
 <pubDate>Wed, 05 Aug 2026 01:15:27 +0000</pubDate>
 <category>TV</category>
 <description>&lt;img src="https://www.metacritic.com/a/img/resize/322cafed99ed41ca40129b5b6d449d0a2375b4f0/catalog/provider/7/2/7-1785866168.jpg?auto=webp&amp;fit=crop&amp;height=675&amp;width=1200" alt="" /&gt;&lt;br /&gt;6 reviews · 83% positive</description>
-</item>
-<item>
-<title>[60] Nightborn (Movie)</title>
-<link>https://www.metacritic.com/movie/nightborn/</link>
-<guid isPermaLink="false">https://www.metacritic.com/movie/nightborn/</guid>
-<pubDate>Mon, 03 Aug 2026 19:13:20 +0000</pubDate>
-<category>Movie</category>
-<description>&lt;img src="https://www.metacritic.com/a/img/resize/0592dfb4361d73cb6e6b80b00df89cd43ccc5543/catalog/provider/7/2/7-1771885468.jpg?auto=webp&amp;fit=crop&amp;height=675&amp;width=1200" alt="" /&gt;&lt;br /&gt;4 reviews · 75% positive</description>
 </item>
 </channel>
 </rss>

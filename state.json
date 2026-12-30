@@ -20354,6 +20354,32 @@
         "key": null,
         "no_id": true
       }
+    },
+    "https://www.metacritic.com/movie/look-back-2026/": {
+      "title": "Look Back",
+      "score": 77,
+      "media": "movie",
+      "release_date": "Dec 30, 2026",
+      "emitted_at": "2026-12-30T02:20:07.133203+00:00",
+      "feed_date": "2026-12-30T02:20:07.133203+00:00",
+      "image": "https://www.metacritic.com/a/img/resize/3e187e10393d22cf58609ea27de1621bfb21773a/catalog/provider/2/13/2-b27d7f8d8f3d29847a1abd4b7bd01b38.jpg?auto=webp&fit=cover&height=288&quality=70&width=192",
+      "detail": {
+        "critic_count": 15,
+        "pos": 73,
+        "user_tbd": true,
+        "image": "https://www.metacritic.com/a/img/resize/d2850a39cfcdc6516b72036973f60cbca4968384/catalog/provider/7/2/7-1781043903.jpg?auto=webp&fit=crop&height=675&width=1200",
+        "v": 3
+      },
+      "providers": {
+        "v": 3,
+        "match": false,
+        "checked": "2026-12-30"
+      },
+      "trailer": {
+        "v": 3,
+        "key": null,
+        "no_id": true
+      }
     }
   },
   "seasons": {
@@ -21607,7 +21633,8 @@
     },
     "https://www.metacritic.com/tv/canadas-drag-race/season-7/": {
       "first_seen": "2026-10-30",
-      "ok": true
+      "ok": true,
+      "gave_up": true
     },
     "https://www.metacritic.com/tv/sonic-prime/season-5/": {
       "first_seen": "2026-10-31",
