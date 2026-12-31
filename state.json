@@ -22866,10 +22866,12 @@
       "first_seen": "2026-12-31"
     },
     "https://www.metacritic.com/tv/scrubs-2026/season-10/": {
-      "first_seen": "2026-12-31"
+      "first_seen": "2026-12-31",
+      "ok": true
     },
     "https://www.metacritic.com/tv/scrubs/season-10/": {
-      "first_seen": "2026-12-31"
+      "first_seen": "2026-12-31",
+      "ok": true
     },
     "https://www.metacritic.com/tv/sesame-street/season-57/": {
       "first_seen": "2026-12-31"
