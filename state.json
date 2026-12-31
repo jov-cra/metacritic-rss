@@ -22886,10 +22886,12 @@
       "first_seen": "2026-12-31"
     },
     "https://www.metacritic.com/tv/sullivans-crossing/season-5/": {
-      "first_seen": "2026-12-31"
+      "first_seen": "2026-12-31",
+      "ok": true
     },
     "https://www.metacritic.com/tv/tales-of-the-teenage-mutant-ninja-turtles/season-3/": {
-      "first_seen": "2026-12-31"
+      "first_seen": "2026-12-31",
+      "ok": true
     },
     "https://www.metacritic.com/tv/the-chair-company/season-2/": {
       "first_seen": "2026-12-31"
