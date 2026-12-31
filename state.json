@@ -20380,6 +20380,63 @@
         "key": null,
         "no_id": true
       }
+    },
+    "https://www.metacritic.com/tv/12-12-12/": {
+      "title": "12 12 12",
+      "score": 55,
+      "media": "tv",
+      "release_date": "Dec 31, 2026",
+      "emitted_at": "2026-12-31T00:41:55.918867+00:00",
+      "feed_date": "2026-12-31T00:41:55.918867+00:00",
+      "image": "https://www.metacritic.com/a/img/resize/4289a336a3aa92ca430cac8539da6f9ff7f47fe3/catalog/provider/2/2/2-e5cf8a4a626437c9b770d85671c590fa.jpg?auto=webp&fit=cover&height=288&quality=70&width=192",
+      "detail": {
+        "critic_count": 14,
+        "pos": 29,
+        "user_count": 26,
+        "user_score": 4.8,
+        "image": "https://www.metacritic.com/a/img/resize/e357b7b29050d0eab6f82436d46e70ef733b6822/catalog/provider/7/2/7-1794502336.jpg?auto=webp&fit=crop&height=675&width=1200",
+        "v": 3
+      },
+      "providers": {
+        "v": 3,
+        "match": true,
+        "summary": {
+          "flat": [
+            "Apple TV"
+          ]
+        },
+        "tmdb": "254630",
+        "checked": "2026-12-31"
+      },
+      "trailer": {
+        "v": 3,
+        "key": "pWdt8WMCqnc",
+        "checked": "2026-12-31"
+      }
+    },
+    "https://www.metacritic.com/tv/baywatch-2027/": {
+      "title": "Baywatch (2027)",
+      "score": 53,
+      "media": "tv",
+      "release_date": "Dec 31, 2026",
+      "emitted_at": "2026-12-31T00:41:55.918867+00:00",
+      "feed_date": "2026-12-31T00:41:55.918867+00:00",
+      "image": "https://www.metacritic.com/a/img/resize/73fd619361855712448e8499e184664f3ac6c33c/catalog/provider/7/2/7-1797622120.jpg?auto=webp&fit=cover&height=288&quality=70&width=192",
+      "detail": {
+        "critic_count": 7,
+        "image": "https://www.metacritic.com/a/img/resize/79a3548e873c6fb21ccc4d1c77eecd7e815152b1/catalog/provider/2/13/2-7a9cfc7a72df6de2d553a1ed3af35210.jpg?auto=webp&fit=crop&height=675&width=1200",
+        "v": 3
+      },
+      "providers": {
+        "v": 3,
+        "match": false,
+        "checked": "2026-12-31"
+      },
+      "trailer": {
+        "v": 3,
+        "key": null,
+        "no_id": true
+      }
     }
   },
   "seasons": {
@@ -21638,7 +21695,8 @@
     },
     "https://www.metacritic.com/tv/sonic-prime/season-5/": {
       "first_seen": "2026-10-31",
-      "ok": true
+      "ok": true,
+      "gave_up": true
     },
     "https://www.metacritic.com/tv/boglands/season-2/": {
       "first_seen": "2026-11-03",
@@ -22745,6 +22803,118 @@
     },
     "https://www.metacritic.com/tv/one-night-in-idaho-the-college-murders/season-2/": {
       "first_seen": "2026-12-28"
+    },
+    "https://www.metacritic.com/tv/am-i-being-unreasonable/season-3/": {
+      "first_seen": "2026-12-31"
+    },
+    "https://www.metacritic.com/tv/best-medicine/season-2/": {
+      "first_seen": "2026-12-31"
+    },
+    "https://www.metacritic.com/tv/celebrity-big-brother/season-25/": {
+      "first_seen": "2026-12-31"
+    },
+    "https://www.metacritic.com/tv/changing-ends/season-4/": {
+      "first_seen": "2026-12-31"
+    },
+    "https://www.metacritic.com/tv/cooper-fry/season-2/": {
+      "first_seen": "2026-12-31"
+    },
+    "https://www.metacritic.com/tv/cruel-summer/season-3/": {
+      "first_seen": "2026-12-31"
+    },
+    "https://www.metacritic.com/tv/diners-drive-ins-dives/season-54/": {
+      "first_seen": "2026-12-31"
+    },
+    "https://www.metacritic.com/tv/down-cemetery-road/season-2/": {
+      "first_seen": "2026-12-31"
+    },
+    "https://www.metacritic.com/tv/everybodys-live-with-john-mulaney/season-2/": {
+      "first_seen": "2026-12-31"
+    },
+    "https://www.metacritic.com/tv/fbi-true/season-9/": {
+      "first_seen": "2026-12-31"
+    },
+    "https://www.metacritic.com/tv/foundation/season-4/": {
+      "first_seen": "2026-12-31"
+    },
+    "https://www.metacritic.com/tv/frontline/season-45/": {
+      "first_seen": "2026-12-31"
+    },
+    "https://www.metacritic.com/tv/judy-justice/season-4/": {
+      "first_seen": "2026-12-31",
+      "ok": true
+    },
+    "https://www.metacritic.com/tv/life-on-our-planet/season-2/": {
+      "first_seen": "2026-12-31"
+    },
+    "https://www.metacritic.com/tv/love-is-blind-uk/season-4/": {
+      "first_seen": "2026-12-31"
+    },
+    "https://www.metacritic.com/tv/married-at-first-sight/season-20/": {
+      "first_seen": "2026-12-31"
+    },
+    "https://www.metacritic.com/tv/real-time-with-bill-maher/season-24/": {
+      "first_seen": "2026-12-31"
+    },
+    "https://www.metacritic.com/tv/rebus/season-2/": {
+      "first_seen": "2026-12-31"
+    },
+    "https://www.metacritic.com/tv/regular-show-the-lost-tapes/season-2/": {
+      "first_seen": "2026-12-31"
+    },
+    "https://www.metacritic.com/tv/rotten-legacy/season-2/": {
+      "first_seen": "2026-12-31"
+    },
+    "https://www.metacritic.com/tv/scrubs-2026/season-10/": {
+      "first_seen": "2026-12-31"
+    },
+    "https://www.metacritic.com/tv/scrubs/season-10/": {
+      "first_seen": "2026-12-31"
+    },
+    "https://www.metacritic.com/tv/sesame-street/season-57/": {
+      "first_seen": "2026-12-31"
+    },
+    "https://www.metacritic.com/tv/snapped/season-37/": {
+      "first_seen": "2026-12-31"
+    },
+    "https://www.metacritic.com/tv/steel-ball-run-jojos-bizarre-adventure/season-2/": {
+      "first_seen": "2026-12-31"
+    },
+    "https://www.metacritic.com/tv/steel-ball-run-jojos-bizarre-adventure/season-3/": {
+      "first_seen": "2026-12-31"
+    },
+    "https://www.metacritic.com/tv/sullivans-crossing/season-5/": {
+      "first_seen": "2026-12-31"
+    },
+    "https://www.metacritic.com/tv/tales-of-the-teenage-mutant-ninja-turtles/season-3/": {
+      "first_seen": "2026-12-31"
+    },
+    "https://www.metacritic.com/tv/the-chair-company/season-2/": {
+      "first_seen": "2026-12-31"
+    },
+    "https://www.metacritic.com/tv/the-secret-lives-of-mormon-wives/season-4/": {
+      "first_seen": "2026-12-31"
+    },
+    "https://www.metacritic.com/tv/the-silent-service-season-one---the-battle-of-tokyo-bay/season-2/": {
+      "first_seen": "2026-12-31"
+    },
+    "https://www.metacritic.com/tv/the-witcher/season-5/": {
+      "first_seen": "2026-12-31"
+    },
+    "https://www.metacritic.com/tv/trailer-park-boys/season-13/": {
+      "first_seen": "2026-12-31"
+    },
+    "https://www.metacritic.com/tv/tyler-perrys-house-of-payne/season-15/": {
+      "first_seen": "2026-12-31"
+    },
+    "https://www.metacritic.com/tv/tyler-perrys-sistas/season-11/": {
+      "first_seen": "2026-12-31"
+    },
+    "https://www.metacritic.com/tv/waterloo-road/season-17/": {
+      "first_seen": "2026-12-31"
+    },
+    "https://www.metacritic.com/tv/wondla/season-4/": {
+      "first_seen": "2026-12-31"
     }
   }
 }
