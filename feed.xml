@@ -5,8 +5,16 @@
 <link>https://www.metacritic.com/</link>
 <description>Metacritic movie &amp; TV releases with a Metascore (any), auto-generated. Trailer links: this product uses the TMDB API but is not endorsed or certified by TMDB.</description>
 <language>en</language>
-<lastBuildDate>Thu, 31 Dec 2026 00:41:55 +0000</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 21:51:34 +0000</lastBuildDate>
 <atom:link href="https://jov-cra.github.io/metacritic-rss/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>[33] Pendulum (Movie)</title>
+<link>https://www.metacritic.com/movie/pendulum/</link>
+<guid isPermaLink="false">https://www.metacritic.com/movie/pendulum/</guid>
+<pubDate>Fri, 01 Jan 2027 21:51:34 +0000</pubDate>
+<category>Movie</category>
+<description>&lt;img src="https://www.metacritic.com/a/img/resize/cb8feba25cb9d0b95adb62d720978b2f0a4a03d6/catalog/provider/7/2/7-1787849428.jpg?auto=webp&amp;fit=crop&amp;height=675&amp;width=1200" alt="" /&gt;&lt;br /&gt;6 reviews · 0% positive</description>
+</item>
 <item>
 <title>[53] Baywatch (2027) (TV)</title>
 <link>https://www.metacritic.com/tv/baywatch-2027/</link>
@@ -3998,14 +4006,6 @@
 <pubDate>Thu, 06 Aug 2026 01:12:56 +0000</pubDate>
 <category>Movie</category>
 <description>&lt;img src="https://www.metacritic.com/a/img/resize/8f028260821ba3eef40dfdd3433d81149b72b499/catalog/provider/2/13/2-9e7997a2bdee1fb04bf48afd275bc05d.jpg?auto=webp&amp;fit=crop&amp;height=675&amp;width=1200" alt="" /&gt;&lt;br /&gt;17 reviews · 88% positive</description>
-</item>
-<item>
-<title>[59] The Shards (TV)</title>
-<link>https://www.metacritic.com/tv/the-shards/</link>
-<guid isPermaLink="false">https://www.metacritic.com/tv/the-shards/</guid>
-<pubDate>Wed, 05 Aug 2026 15:52:14 +0000</pubDate>
-<category>TV</category>
-<description>&lt;img src="https://www.metacritic.com/a/img/resize/c2bb0e08238e438f574c8438670f01eac7a81ba2/catalog/provider/2/13/2-bd3a80f70c1afa6f7fa8718e5689257a.jpg?auto=webp&amp;fit=crop&amp;height=675&amp;width=1200" alt="" /&gt;&lt;br /&gt;8 reviews · 50% positive</description>
 </item>
 </channel>
 </rss>

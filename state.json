@@ -20437,6 +20437,32 @@
         "key": null,
         "no_id": true
       }
+    },
+    "https://www.metacritic.com/movie/pendulum/": {
+      "title": "Pendulum",
+      "score": 33,
+      "media": "movie",
+      "release_date": "Jan 1, 2027",
+      "emitted_at": "2027-01-01T21:51:34.554092+00:00",
+      "feed_date": "2027-01-01T21:51:34.554092+00:00",
+      "image": "https://www.metacritic.com/a/img/resize/f82348ab7ff68334c8738fe16c56930e81e0dc10/catalog/provider/7/2/7-1791306482.jpg?auto=webp&fit=cover&height=288&quality=70&width=192",
+      "detail": {
+        "critic_count": 6,
+        "pos": 0,
+        "user_tbd": true,
+        "image": "https://www.metacritic.com/a/img/resize/cb8feba25cb9d0b95adb62d720978b2f0a4a03d6/catalog/provider/7/2/7-1787849428.jpg?auto=webp&fit=crop&height=675&width=1200",
+        "v": 3
+      },
+      "providers": {
+        "v": 3,
+        "match": false,
+        "checked": "2027-01-01"
+      },
+      "trailer": {
+        "v": 3,
+        "key": null,
+        "no_id": true
+      }
     }
   },
   "seasons": {
@@ -22899,10 +22925,12 @@
       "ok": true
     },
     "https://www.metacritic.com/tv/the-secret-lives-of-mormon-wives/season-4/": {
-      "first_seen": "2026-12-31"
+      "first_seen": "2026-12-31",
+      "ok": true
     },
     "https://www.metacritic.com/tv/the-silent-service-season-one---the-battle-of-tokyo-bay/season-2/": {
-      "first_seen": "2026-12-31"
+      "first_seen": "2026-12-31",
+      "ok": true
     },
     "https://www.metacritic.com/tv/the-witcher/season-5/": {
       "first_seen": "2026-12-31"
@@ -22932,9 +22960,13 @@
       "first_seen": "2027-01-01"
     },
     "https://www.metacritic.com/tv/the-traitors-uk/season-5/": {
-      "first_seen": "2027-01-01"
+      "first_seen": "2027-01-01",
+      "ok": true
     },
     "https://www.metacritic.com/tv/wwe-friday-night-smackdown!/season-29/": {
+      "first_seen": "2027-01-01"
+    },
+    "https://www.metacritic.com/tv/house-hunters-international/season-213/": {
       "first_seen": "2027-01-01"
     }
   }
