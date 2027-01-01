@@ -22498,7 +22498,8 @@
       "ok": true
     },
     "https://www.metacritic.com/tv/the-circle/season-8/": {
-      "first_seen": "2026-11-17"
+      "first_seen": "2026-11-17",
+      "ok": true
     },
     "https://www.metacritic.com/tv/3-body-problem/season-2/": {
       "first_seen": "2026-11-17",
@@ -22894,7 +22895,8 @@
       "ok": true
     },
     "https://www.metacritic.com/tv/the-chair-company/season-2/": {
-      "first_seen": "2026-12-31"
+      "first_seen": "2026-12-31",
+      "ok": true
     },
     "https://www.metacritic.com/tv/the-secret-lives-of-mormon-wives/season-4/": {
       "first_seen": "2026-12-31"
@@ -22919,6 +22921,18 @@
     },
     "https://www.metacritic.com/tv/wondla/season-4/": {
       "first_seen": "2026-12-31"
+    },
+    "https://www.metacritic.com/tv/black-snow/season-3/": {
+      "first_seen": "2027-01-01"
+    },
+    "https://www.metacritic.com/tv/doctor-foster-a-woman-scorned/season-3/": {
+      "first_seen": "2027-01-01"
+    },
+    "https://www.metacritic.com/tv/the-traitors-uk/season-5/": {
+      "first_seen": "2027-01-01"
+    },
+    "https://www.metacritic.com/tv/wwe-friday-night-smackdown!/season-29/": {
+      "first_seen": "2027-01-01"
     }
   }
 }
