@@ -5,8 +5,16 @@
 <link>https://www.metacritic.com/</link>
 <description>Metacritic movie &amp; TV releases with a Metascore (any), auto-generated. Trailer links: this product uses the TMDB API but is not endorsed or certified by TMDB.</description>
 <language>en</language>
-<lastBuildDate>Fri, 01 Jan 2027 21:51:34 +0000</lastBuildDate>
+<lastBuildDate>Sat, 02 Jan 2027 02:17:21 +0000</lastBuildDate>
 <atom:link href="https://jov-cra.github.io/metacritic-rss/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>[63] The Rockford Files (2027) (TV)</title>
+<link>https://www.metacritic.com/tv/the-rockford-files-2027/</link>
+<guid isPermaLink="false">https://www.metacritic.com/tv/the-rockford-files-2027/</guid>
+<pubDate>Sat, 02 Jan 2027 02:17:21 +0000</pubDate>
+<category>TV</category>
+<description>&lt;img src="https://www.metacritic.com/a/img/resize/68255c10059cee9635b6bf64f6d0aecc13825e77/catalog/provider/2/13/2-8d5bd11b40561c58a60b34a8f6c70510.jpg?auto=webp&amp;fit=crop&amp;height=675&amp;width=1200" alt="" /&gt;&lt;br /&gt;8 reviews · 63% positive</description>
+</item>
 <item>
 <title>[33] Pendulum (Movie)</title>
 <link>https://www.metacritic.com/movie/pendulum/</link>
@@ -3998,14 +4006,6 @@
 <pubDate>Thu, 06 Aug 2026 23:46:09 +0000</pubDate>
 <category>TV</category>
 <description>&lt;img src="https://www.metacritic.com/a/img/resize/dd6842b0930a936d201d83a3327561ae7ed41235/catalog/provider/2/13/2-7634044505bb80d78609297bf97ec7da.jpg?auto=webp&amp;fit=crop&amp;height=675&amp;width=1200" alt="" /&gt;&lt;br /&gt;4 reviews · 100% positive</description>
-</item>
-<item>
-<title>[81] Raise the Red Lantern (Movie)</title>
-<link>https://www.metacritic.com/movie/raise-the-red-lantern/</link>
-<guid isPermaLink="false">https://www.metacritic.com/movie/raise-the-red-lantern/</guid>
-<pubDate>Thu, 06 Aug 2026 01:12:56 +0000</pubDate>
-<category>Movie</category>
-<description>&lt;img src="https://www.metacritic.com/a/img/resize/8f028260821ba3eef40dfdd3433d81149b72b499/catalog/provider/2/13/2-9e7997a2bdee1fb04bf48afd275bc05d.jpg?auto=webp&amp;fit=crop&amp;height=675&amp;width=1200" alt="" /&gt;&lt;br /&gt;17 reviews · 88% positive</description>
 </item>
 </channel>
 </rss>

@@ -20463,6 +20463,32 @@
         "key": null,
         "no_id": true
       }
+    },
+    "https://www.metacritic.com/tv/the-rockford-files-2027/": {
+      "title": "The Rockford Files (2027)",
+      "score": 63,
+      "media": "tv",
+      "release_date": "Jan 2, 2027",
+      "emitted_at": "2027-01-02T02:17:21.459164+00:00",
+      "feed_date": "2027-01-02T02:17:21.459164+00:00",
+      "image": "https://www.metacritic.com/a/img/resize/8868ff6e55e8e6608a3883cd7c05b26c3678fad3/catalog/provider/2/2/2-db35734ea4c897c403df8a1a69d65f47.jpg?auto=webp&fit=cover&height=288&quality=70&width=192",
+      "detail": {
+        "critic_count": 8,
+        "pos": 63,
+        "user_tbd": true,
+        "image": "https://www.metacritic.com/a/img/resize/68255c10059cee9635b6bf64f6d0aecc13825e77/catalog/provider/2/13/2-8d5bd11b40561c58a60b34a8f6c70510.jpg?auto=webp&fit=crop&height=675&width=1200",
+        "v": 3
+      },
+      "providers": {
+        "v": 3,
+        "match": false,
+        "checked": "2027-01-02"
+      },
+      "trailer": {
+        "v": 3,
+        "key": null,
+        "no_id": true
+      }
     }
   },
   "seasons": {
@@ -21683,7 +21709,8 @@
     "https://www.metacritic.com/tv/st-denis-medical/season-3/": {
       "first_seen": "2026-10-27",
       "ok": true,
-      "premiere": "Nov 2, 2026"
+      "premiere": "Nov 2, 2026",
+      "gave_up": true
     },
     "https://www.metacritic.com/tv/ncis/season-24/": {
       "first_seen": "2026-10-28",
@@ -22801,7 +22828,8 @@
       "ok": true
     },
     "https://www.metacritic.com/tv/bobs-burgers/season-17/": {
-      "first_seen": "2026-12-22"
+      "first_seen": "2026-12-22",
+      "ok": true
     },
     "https://www.metacritic.com/tv/family-guy/season-25/": {
       "first_seen": "2026-12-22"
@@ -22822,7 +22850,8 @@
       "first_seen": "2026-12-25"
     },
     "https://www.metacritic.com/tv/bridgerton/season-5/": {
-      "first_seen": "2026-12-26"
+      "first_seen": "2026-12-26",
+      "ok": true
     },
     "https://www.metacritic.com/tv/who-wants-to-be-a-millionaire-uk/season-42/": {
       "first_seen": "2026-12-26",
@@ -22838,7 +22867,8 @@
       "first_seen": "2026-12-31"
     },
     "https://www.metacritic.com/tv/celebrity-big-brother/season-25/": {
-      "first_seen": "2026-12-31"
+      "first_seen": "2026-12-31",
+      "ok": true
     },
     "https://www.metacritic.com/tv/changing-ends/season-4/": {
       "first_seen": "2026-12-31"
